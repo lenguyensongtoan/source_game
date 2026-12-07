@@ -1,0 +1,262 @@
+{
+  "sets": [
+    {
+      "game": "nhin-hinh-doan-ten",
+      "version": "1.0",
+      "total_questions": 1,
+      "reveal_rules": {
+        "max_time_sec": 60,
+        "interval_sec": 5,
+        "phase_1_until_sec": 45,
+        "phase_1_reveal": {
+          "short_len_max": 6,
+          "short_reveal": 1,
+          "long_reveal_min": 1,
+          "long_reveal_max": 2
+        },
+        "phase_2_from_sec": 45,
+        "phase_2_reveal_min": 2,
+        "phase_2_reveal_max": 4
+      },
+      "questions": [
+        {
+          "id": 1,
+          "image": "/assets/game2/q21.png",
+          "answer": "Tấm chiếu mới",
+          "normalized_answer": "tamchieumoi",
+          "length_no_space": 11,
+          "difficulty": 1,
+          "meaning": "Dùng để chỉ những người thiếu kinh nghiệm, còn non nớt, hoặc chưa từng trải trong một lĩnh vực hoặc khía cạnh nào đó của cuộc sống",
+          "tags": [
+            "slang",
+            "vietnam"
+          ]
+        }
+      ]
+    },
+    {
+      "game": "nhin-hinh-doan-ten",
+      "version": "1.0",
+      "total_questions": 5,
+      "reveal_rules": {
+        "max_time_sec": 60,
+        "interval_sec": 5,
+        "phase_1_until_sec": 45,
+        "phase_1_reveal": {
+          "short_len_max": 6,
+          "short_reveal": 1,
+          "long_reveal_min": 1,
+          "long_reveal_max": 2
+        },
+        "phase_2_from_sec": 45,
+        "phase_2_reveal_min": 2,
+        "phase_2_reveal_max": 4
+      },
+      "questions": [
+        {
+          "id": 1,
+          "image": "/assets/game2/q36.png",
+          "answer": "Hẹ hẹ hẹ",
+          "normalized_answer": "hehehe",
+          "length_no_space": 6,
+          "difficulty": 1,
+          "meaning": "",
+          "tags": [
+            "catchphrase",
+            "meme"
+          ]
+        },
+        {
+          "id": 2,
+          "image": "/assets/game2/q28.png",
+          "answer": "Thua Gia Cát Lượng mỗi cái quạt",
+          "normalized_answer": "thuagiacatluongmoicaiquat",
+          "length_no_space": 25,
+          "difficulty": 2,
+          "meaning": "So sánh hài hước với mưu sĩ Gia Cát Lượng và chiếc quạt lông biểu tượng.",
+          "tags": [
+            "history",
+            "meme"
+          ]
+        },
+        {
+          "id": 3,
+          "image": "/assets/game2/q30.png",
+          "answer": "Ai sợ thì đi về",
+          "normalized_answer": "aisothidive",
+          "length_no_space": 11,
+          "difficulty": 1,
+          "meaning": "Câu nói đanh thép để trấn an hoặc thách thức người ngại ngùng rút lui.",
+          "tags": [
+            "catchphrase",
+            "meme"
+          ]
+        },
+        {
+          "id": 4,
+          "image": "/assets/game2/q31.png",
+          "answer": "Cơm nước gì chưa người đẹp",
+          "normalized_answer": "comnuocgichuanguoidep",
+          "length_no_space": 21,
+          "difficulty": 2,
+          "meaning": "Lời hỏi thăm kiểu trêu đùa, lịch sự nhưng thân mật.",
+          "tags": [
+            "flirt",
+            "vietnam"
+          ]
+        },
+        {
+          "id": 5,
+          "image": "/assets/game2/q23.png",
+          "answer": "Anh nhắc em",
+          "normalized_answer": "anhnhacem",
+          "length_no_space": 9,
+          "difficulty": 1,
+          "meaning": "Xuất phát từ phong cách điều hành dứt khoát, nghiêm khắc của trọng tài Nguyễn Xuân Cương trên sân cỏ. Câu nói mang sắc thái nhắc nhở, răn đe, thường được dùng để châm biếm hoặc yêu cầu trật tự trong các tình huống hài hước.",
+          "tags": [
+            "phrase",
+            "vietnam"
+          ]
+        },
+        {
+          "id": 6,
+          "image": "/assets/game2/q27.png",
+          "answer": "Baby Three",
+          "normalized_answer": "babythree",
+          "length_no_space": 9,
+          "difficulty": 1,
+          "meaning": "Cụm từ tiếng Anh nhấn mạnh “em bé thứ ba” theo phong cách meme.",
+          "tags": [
+            "english",
+            "meme"
+          ]
+        },
+        {
+          "id": 7,
+          "image": "/assets/game2/q25.png",
+          "answer": "Nhét chữ vào mồm",
+          "normalized_answer": "nhetchuvaomom",
+          "length_no_space": 18,
+          "difficulty": 2,
+          "meaning": "Chỉ hành động áp đặt, khẳng định ai đó đã nói một điều gì đó mà thực tế họ không hề nói, hoặc cố tình xuyên tạc lời nói của người khác theo ý đồ cá nhân.",
+          "tags": [
+            "meme",
+            "reaction"
+          ]
+        }
+      ]
+    },
+    {
+      "game": "nhin-hinh-doan-ten",
+      "version": "1.0",
+      "total_questions": 5,
+      "reveal_rules": {
+        "max_time_sec": 60,
+        "interval_sec": 5,
+        "phase_1_until_sec": 45,
+        "phase_1_reveal": {
+          "short_len_max": 6,
+          "short_reveal": 1,
+          "long_reveal_min": 1,
+          "long_reveal_max": 2
+        },
+        "phase_2_from_sec": 45,
+        "phase_2_reveal_min": 2,
+        "phase_2_reveal_max": 4
+      },
+      "questions": [
+        {
+          "id": 1,
+          "image": "/assets/game2/q35.webp",
+          "answer": "Hdpe là ngon luôn",
+          "normalized_answer": "hdpelangonluon",
+          "length_no_space": 14,
+          "difficulty": 2,
+          "meaning": "",
+          "tags": [
+            "meme",
+            "reaction"
+          ]
+        },
+        {
+          "id": 2,
+          "image": "/assets/game2/q34.jpg",
+          "answer": "Mùa thu Hà Nội",
+          "normalized_answer": "muathuhanoi",
+          "length_no_space": 11,
+          "difficulty": 1,
+          "meaning": "Mùa thu Hà Nội thường bắt đầu từ khoảng cuối tháng 8 đến hết tháng 10, mang theo tiết trời dịu mát, nắng vàng hanh hao và gió heo may se lạnh. Đây được coi là mùa lãng mạn và đẹp nhất trong năm của Thủ đô.",
+          "tags": [
+            "reaction",
+            "meme"
+          ]
+        },
+        {
+          "id": 3,
+          "image": "/assets/game2/q38.jpeg",
+          "answer": "Lốp dự phòng",
+          "normalized_answer": "lopduphong",
+          "length_no_space": 10,
+          "difficulty": 2,
+          "meaning": "Câu chối tội kiểu hài hước, phủ nhận không làm gì cả.",
+          "tags": [
+            "reaction",
+            "meme"
+          ]
+        },
+        {
+          "id": 4,
+          "image": "/assets/game2/q26.png",
+          "answer": "Vua chúa ngày xưa cũng chỉ đến thế là cùng",
+          "normalized_answer": "vuachuangayxuacungchidenthelacung",
+          "length_no_space": 33,
+          "difficulty": 3,
+          "meaning": "Lời châm biếm rằng quyền uy tối đa cũng chỉ đến mức đó thôi.",
+          "tags": [
+            "sarcasm",
+            "vietnam"
+          ]
+        },
+        {
+          "id": 5,
+          "image": "/assets/game2/q29.webp",
+          "answer": "Tuyệt đối điện ảnh",
+          "normalized_answer": "tuyetdoidienanh",
+          "length_no_space": 15,
+          "difficulty": 2,
+          "meaning": "Khen thứ gì đó mang chất “cinematic” cực kỳ ấn tượng.",
+          "tags": [
+            "praise",
+            "meme"
+          ]
+        },
+        {
+          "id": 6,
+          "image": "/assets/game2/q37.jpg",
+          "answer": "Còn cái nịt",
+          "normalized_answer": "concainit",
+          "length_no_space": 9,
+          "difficulty": 2,
+          "meaning": "Khen thứ gì đó mang chất “cinematic” cực kỳ ấn tượng.",
+          "tags": [
+            "praise",
+            "meme"
+          ]
+        },
+        {
+          "id": 7,
+          "image": "/assets/game2/q33.png",
+          "answer": "Đã làm gì đâu? Đã chạm vào đâu?",
+          "normalized_answer": "dalamgidaudachamvaodau",
+          "length_no_space": 24,
+          "difficulty": 2,
+          "meaning": "Câu chối tội kiểu hài hước, phủ nhận không làm gì cả.",
+          "tags": [
+            "reaction",
+            "meme"
+          ]
+        }
+      ]
+    }
+  ]
+}

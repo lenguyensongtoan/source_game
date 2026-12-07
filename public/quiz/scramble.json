@@ -1,0 +1,436 @@
+[
+  {
+    "set": "demo",
+    "questions": [
+      {
+        "scrambled": "T/g/ơ/n/l/ư/ă/n/g",
+        "answer": "Tăng lương"
+      }
+    ]
+  },
+  {
+    "set": "Đề 1",
+    "questions": [
+      {
+        "scrambled": "ô/S/s/ẻ/n/u",
+        "answer": "Suôn sẻ"
+      },
+      {
+        "scrambled": "u/ệ/i/H/ả/q/u",
+        "answer": "Hiệu quả"
+      },
+      {
+        "scrambled": "h/s/g/t/T/ô/ố/u/n",
+        "answer": "Thông suốt"
+      },
+      {
+        "scrambled": "ê/n/b/ì/Y/n/h",
+        "answer": "Yên bình"
+      },
+      {
+        "scrambled": "h/i/N/ệ/t/o/á/n",
+        "answer": "Náo nhiệt"
+      },
+      {
+        "scrambled": "ư/t/ớ/Ẩ/m",
+        "answer": "Ẩm ướt"
+      },
+      {
+        "scrambled": "ồ/i/B/i/ồ/h",
+        "answer": "Bồi hồi"
+      },
+      {
+        "scrambled": "ư/C/g/o/ờ/a",
+        "answer": "Cao cường"
+      },
+      {
+        "scrambled": "t/c/n/â/C/ự/h/h",
+        "answer": "Chân thực"
+      },
+      {
+        "scrambled": "n/ấ/i/Ch/đ/ế/u",
+        "answer": "Chiến đấu"
+      },
+      {
+        "scrambled": "b/â/ằ/g/C/n",
+        "answer": "Cân bằng"
+      },
+      {
+        "scrambled": "o/á/Ch/g/ớ/ư/ấ/p/n/n/h",
+        "answer": "Chớp nhoáng"
+      },
+      {
+        "scrambled": "s/ử/C/ổ/a",
+        "answer": "Cửa sổ"
+      },
+      {
+        "scrambled": "n/ư/c/g/h/á/B/h",
+        "answer": "Bánh chưng"
+      },
+      {
+        "scrambled": "i/ô/a/g/h/T/n",
+        "answer": "Thông gia"
+      },
+      {
+        "scrambled": "h/õ/N/c/n/á/g/g",
+        "answer": "Ngõ ngách"
+      },
+      {
+        "scrambled": "g/n/ã/Th/ư/i",
+        "answer": "Thư giãn"
+      },
+      {
+        "scrambled": "n/i/p/X/đ/ẹ/h",
+        "answer": "Xinh đẹp"
+      },
+      {
+        "scrambled": "ơ/D/t/ễ/h/g/n/ư",
+        "answer": "Dễ thương"
+      },
+      {
+        "scrambled": "n/ê/á/Đ/u/y/g",
+        "answer": "Đáng yêu"
+      }
+    ]
+  },
+  {
+    "set": "Đề 2",
+    "questions": [
+      {
+        "scrambled": "H/ư/à/c/i/ớ/h",
+        "answer": "Hài hước"
+      },
+      {
+        "scrambled": "n/h/ẹ/n/N/n/a/h/n",
+        "answer": "Nhanh nhẹn"
+      },
+      {
+        "scrambled": "C/h/ậ/m/c/p/ạ/h",
+        "answer": "Chậm chạp"
+      },
+      {
+        "scrambled": "ẽ/n/M/ạ/m/h",
+        "answer": "Mạnh mẽ"
+      },
+      {
+        "scrambled": "t/ế/ớ/Y/u",
+        "answer": "Yếu ớt"
+      },
+      {
+        "scrambled": "a/C/á/r/o/o",
+        "answer": "Cao ráo"
+      },
+      {
+        "scrambled": "p/ấ/é/T/h/b",
+        "answer": "Thấp bé"
+      },
+      {
+        "scrambled": "n/g/G/à/ọ/n/g",
+        "answer": "Gọn gàng"
+      },
+      {
+        "scrambled": "x/n/L/ộ/ộ/n",
+        "answer": "Lộn xộn"
+      },
+      {
+        "scrambled": "ạ/S/ẽ/c/h/s",
+        "answer": "Sạch sẽ"
+      },
+      {
+        "scrambled": "u/B/n/ẩ/ỉ/h/t",
+        "answer": "Bẩn thỉu"
+      },
+      {
+        "scrambled": "R/ã/ộ/i/g/r/n",
+        "answer": "Rộng rãi"
+      },
+      {
+        "scrambled": "C/h/t/i/ậ/h/ộ/c",
+        "answer": "Chật chội"
+      },
+      {
+        "scrambled": "i/á/T/h/i/ả/m/o",
+        "answer": "Thoải mái"
+      },
+      {
+        "scrambled": "t/N/g/t/ộ/g/n/ạ",
+        "answer": "Ngột ngạt"
+      },
+      {
+        "scrambled": "i/ệ/T/h/n/n/â/t/h",
+        "answer": "Thân thiện"
+      },
+      {
+        "scrambled": "K/h/u/ó/h/ị/c",
+        "answer": "Khó chịu"
+      },
+      {
+        "scrambled": "ê/C/h/p/y/n/i/u/ệ/h",
+        "answer": "Chuyên nghiệp"
+      },
+      {
+        "scrambled": "g/N/ấ/t/n/ă/u/s",
+        "answer": "Năng suất"
+      },
+      {
+        "scrambled": "n/ủ/đ/ộ/h/C/g",
+        "answer": "Chủ động"
+      }
+    ]
+  },
+  {
+    "set": "Đề 3",
+    "questions": [
+      {
+        "scrambled": "L/t/ạ/h/o/i/h/n",
+        "answer": "Linh hoạt"
+      },
+      {
+        "scrambled": "T/n/m/ậ/â/t",
+        "answer": "Tận tâm"
+      },
+      {
+        "scrambled": "T/ỉ/ỉ/m",
+        "answer": "Tỉ mỉ"
+      },
+      {
+        "scrambled": "n/ẩ/C/ậ/t/n/h",
+        "answer": "Cẩn thận"
+      },
+      {
+        "scrambled": "x/í/á/C/h/n/c",
+        "answer": "Chính xác"
+      },
+      {
+        "scrambled": "a/h/y/N/ạ/h/n/n",
+        "answer": "Nhanh nhạy"
+      },
+      {
+        "scrambled": "n/t/i/á/Đ/g/n",
+        "answer": "Đáng tin"
+      },
+      {
+        "scrambled": "n/T/ệ/h/i/c/m/á/r",
+        "answer": "Trách nhiệm"
+      },
+      {
+        "scrambled": "g/ạ/á/n/o/t/S",
+        "answer": "Sáng tạo"
+      },
+      {
+        "scrambled": "ì/K/t/n/ê/r/i",
+        "answer": "Kiên trì"
+      },
+      {
+        "scrambled": "i/ệ/h/n/N/ì/t/t",
+        "answer": "Nhiệt tình"
+      },
+      {
+        "scrambled": "G/g/à/n/ọ/g/n",
+        "answer": "Gọn gàng"
+      },
+      {
+        "scrambled": "K/ỷ/t/ậ/l/u",
+        "answer": "Kỷ luật"
+      },
+      {
+        "scrambled": "p/ậ/T/t/g/n/u/r",
+        "answer": "Tập trung"
+      },
+      {
+        "scrambled": "t/ợ/H/c/á/p",
+        "answer": "Hợp tác"
+      },
+      {
+        "scrambled": "n/ị/Ổ/h/đ/n",
+        "answer": "Ổn định"
+      },
+      {
+        "scrambled": "m/v/i/à/L/c/ệ",
+        "answer": "Làm việc"
+      },
+      {
+        "scrambled": "l/ý/ử/X",
+        "answer": "Xử lý"
+      },
+      {
+        "scrambled": "n/o/H/à/t/n/h/à/h",
+        "answer": "Hoàn thành"
+      },
+      {
+        "scrambled": "K/r/ể/a/t/i/m",
+        "answer": "Kiểm tra"
+      }
+    ]
+  },
+  {
+    "set": "Đề 4",
+    "questions": [
+      {
+        "scrambled": "C/t/ậ/p/n/ậ/h",
+        "answer": "Cập nhật"
+      },
+      {
+        "scrambled": "T/h/o/e/d/i/õ",
+        "answer": "Theo dõi"
+      },
+      {
+        "scrambled": "B/o/á/o/á/c",
+        "answer": "Báo cáo"
+      },
+      {
+        "scrambled": "P/y/ệ/u/ê/t/d/h",
+        "answer": "Phê duyệt"
+      },
+      {
+        "scrambled": "B/à/g/i/o/a/n",
+        "answer": "Bàn giao"
+      },
+      {
+        "scrambled": "n/ự/i/ệ/c/T/h/h",
+        "answer": "Thực hiện"
+      },
+      {
+        "scrambled": "Đ/n/á/h/i/á/g",
+        "answer": "Đánh giá"
+      },
+      {
+        "scrambled": "k/ế/o/h/ạ/c/h/L/ậ/p",
+        "answer": "Lập kế hoạch"
+      },
+      {
+        "scrambled": "G/ử/m/i/a/l/i",
+        "answer": "Gửi mail"
+      },
+      {
+        "scrambled": "i/G/ọ/i/ệ/n/đ",
+        "answer": "Gọi điện"
+      },
+      {
+        "scrambled": "T/o/đ/ổ/r/a/i",
+        "answer": "Trao đổi"
+      },
+      {
+        "scrambled": "H/r/ỗ/t/ợ",
+        "answer": "Hỗ trợ"
+      },
+      {
+        "scrambled": "u/y/i/ế/t/G/i/ả/q",
+        "answer": "Giải quyết"
+      },
+      {
+        "scrambled": "x/u/Đ/ề/ấ/t",
+        "answer": "Đề xuất"
+      },
+      {
+        "scrambled": "T/g/h/ổ/n/ợ/p",
+        "answer": "Tổng hợp"
+      },
+      {
+        "scrambled": "ể/T/r/i/n/k/h/a/i",
+        "answer": "Triển khai"
+      },
+      {
+        "scrambled": "T/d/c/á/n/ó",
+        "answer": "Tán dóc"
+      },
+      {
+        "scrambled": "Ch/é/m/g/ó/i",
+        "answer": "Chém gió"
+      },
+      {
+        "scrambled": "i/N/ó/ạ/x/o",
+        "answer": "Nói xạo"
+      },
+      {
+        "scrambled": "n/i/s/Đ/ù/a/ỡ",
+        "answer": "Đùa giỡn"
+      }
+    ]
+  },
+  {
+    "set": "Đề 5",
+    "questions": [
+      {
+        "scrambled": "T/r/ê/u/ọ/c/c/h",
+        "answer": "Trêu chọc"
+      },
+      {
+        "scrambled": "T/á/m/ệ/y/u/c/h/n",
+        "answer": "Tám chuyện"
+      },
+      {
+        "scrambled": "L/ó/á",
+        "answer": "La ó"
+      },
+      {
+        "scrambled": "N/ó/t/h/ả/y/n/h",
+        "answer": "Nhảy nhót"
+      },
+      {
+        "scrambled": "H/ò/t/á",
+        "answer": "Hát hò"
+      },
+      {
+        "scrambled": "Ă/n/ạ/v",
+        "answer": "Ăn vạ"
+      },
+      {
+        "scrambled": "Q/u/ậ/y/p/á/h",
+        "answer": "Quậy phá"
+      },
+      {
+        "scrambled": "B/à/y/ò/r/t",
+        "answer": "Bày trò"
+      },
+      {
+        "scrambled": "P/h/a/ò/r/t",
+        "answer": "Pha trò"
+      },
+      {
+        "scrambled": "L/ầ/y/ộ/i",
+        "answer": "Lầy lội"
+      },
+      {
+        "scrambled": "Ch/ọ/c/ẹ/h/g/o",
+        "answer": "Chọc ghẹo"
+      },
+      {
+        "scrambled": "B/ư/ô/n/ư/a/d",
+        "answer": "Buôn dưa"
+      },
+      {
+        "scrambled": "T/ấ/u/i/à/h",
+        "answer": "Tấu hài"
+      },
+      {
+        "scrambled": "K/ắ/c/n/h/ệ/g/t/i",
+        "answer": "Khắc nghiệt"
+      },
+      {
+        "scrambled": "P/h/ư/ờ/n/g/t/i",
+        "answer": "Phi thường"
+      },
+      {
+        "scrambled": "T/n/i/v/i/h",
+        "answer": "Tinh vi"
+      },
+      {
+        "scrambled": "H/ư/y/ề/n/ả/o",
+        "answer": "Huyền ảo"
+      },
+      {
+        "scrambled": "C/a/o/s/i/ê/u",
+        "answer": "Cao siêu"
+      },
+      {
+        "scrambled": "P/h/ứ/c/t/ạ/p",
+        "answer": "Phức tạp"
+      },
+      {
+        "scrambled": "T/h/â/m/t/h/ú/y",
+        "answer": "Thâm thúy"
+      }
+    ]
+  }
+]
