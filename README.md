@@ -18,11 +18,14 @@ Nhấn nút toàn màn hình để ẩn thanh điều hướng. Di chuột lên 
 
 ## Hát tiếp nào!
 
-Trong Lịch trình, bấm **Trao giải đua vịt & đố nhạc** lúc 20:00 hoặc mở trực tiếp [Hát tiếp nào!](https://source-game-kohl.vercel.app/hat-tiep). Chọn **Bắt đầu** hoặc **Trộn bài và chơi**. Mỗi dấu hỏi thay cho một từ. Người chơi hát trọn câu, MC nghe và chấm điểm. Game không phát nhạc hay thu âm.
+Trong Lịch trình, bấm **Trao giải đua vịt & đố nhạc** lúc 20:00 hoặc mở trực tiếp [Hát tiếp nào!](https://source-game-kohl.vercel.app/hat-tiep). Chọn **Bắt đầu** hoặc **Trộn bài và chơi**. Mỗi dấu hỏi thay cho một từ. Người chơi hát trọn câu, MC nghe và chấm điểm. Game không thu âm.
 
 - **Space** bắt đầu, hiện đáp án rồi chuyển câu. Phần bị che hiện màu vàng khi mở đáp án.
 - **G** bật hoặc tắt gợi ý tên bài và ca sĩ. **←** và **→** chuyển câu. **Chọn câu** mở bảng số.
 - **Đếm giờ** chạy 15 giây, có thể tạm dừng. Hết giờ, MC vẫn chủ động mở đáp án.
+- **♫ Nhạc nền** phát nhạc chung từ `public/sounds/gaming.mp3` trong 45 giây, độc lập với đếm giờ. Nhấn lại để tạm dừng hoặc tiếp tục. **↺** phát lại đoạn đó. Mở đáp án vẫn giữ nhạc, chuyển câu sẽ dừng nhạc.
+
+Trước khi chiếu, mở **♫ Nhạc** để chọn 30, 45, 60 giây hoặc cả bài. MC có thể chọn bản beat riêng cho từng câu và đặt giây bắt đầu. Khi đã gắn tệp, bấm **♫ Phát bài** trong câu tương ứng. Để ghép hàng loạt, đặt tên theo tên bài hoặc số thứ tự ban đầu như `01.mp3`, `02.mp3`. Trộn câu vẫn giữ đúng tệp theo bài. Tệp phát trên máy của MC, không gửi lên máy chủ. Tải lại trang hoặc đóng tab sẽ xóa các lựa chọn này.
 
 20 bài được chọn từ [bảng xếp hạng Spotify Việt Nam do Kworb tổng hợp](https://kworb.net/spotify/country/vn_daily.html) ngày 26/12/2026. [Dữ liệu trò chơi](src/data/hat-tiep.json) ghi thứ hạng ngày đó và liên kết nguồn lời cho từng bài. Trong trường `line`, đặt 2–3 từ cần che trong một cặp ngoặc vuông và dùng `\n` để ngắt dòng.
 

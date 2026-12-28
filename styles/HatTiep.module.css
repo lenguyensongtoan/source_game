@@ -166,3 +166,75 @@
   .lyric { margin: 1vh auto; font-size: min(6vw,9vh); }
   .cta { font-size: 16px; }
 }
+.audioBar, .lengths, .audioSettings header, .offset {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.audioBar { justify-content: center; flex-wrap: wrap; color: var(--gold); }
+.audioBar button span { font-variant-numeric: tabular-nums; }
+.audioBar button[aria-pressed="true"] { background: #ffdd8921; border-color: var(--gold); }
+.audioBar button:last-of-type { padding: .42em .7em; }
+.audioBar small { flex-basis: 100%; color: #ffbac8; }
+.audioSettings {
+  width: min(94vw, 640px);
+  max-height: 86svh;
+  background: #211940;
+  border: 1px solid #ffffff30;
+  border-radius: 20px;
+  padding: 0;
+  text-align: left;
+  color: white;
+}
+.audioSettings::backdrop { background: #080919ce; }
+.audioSettings header, .offset { justify-content: space-between; }
+.audioSettings header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #2c2151;
+  padding: 12px 20px;
+}
+.audioSettings h2 { margin: 0; font-size: 20px; }
+.audioSettings header button, .offset button { color: var(--gold); }
+.audioBody { padding: 18px; font-size: 15px; }
+.audioBody p, .songRow small { color: #dcd1f6; }
+.audioSettings button, .fileButton { font-size: 15px; }
+.fileButton, .lengths button {
+  background: #ffffff12;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid #ffffff29;
+  cursor: pointer;
+}
+.lengths { flex-wrap: wrap; }
+.lengths button[aria-pressed="true"], .fileButton:hover { background: var(--gold); color: #17132a; }
+.fileButton { position: relative; display: inline-block; overflow: hidden; white-space: nowrap; }
+.fileButton input { position: absolute; inset: 0; opacity: 0; width: 100%; cursor: pointer; }
+.fileButton:focus-within { outline: 2px solid var(--gold); }
+.songRow {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 0;
+  border-top: 1px solid #ffffff29;
+}
+.songRow[aria-current] b { color: var(--gold); }
+.songRow small { display: block; overflow-wrap: anywhere; }
+.offset { grid-column: 1/-1; }
+.offset input { font: inherit; width: 5em; padding: 4px; }
+@media(max-width: 760px) {
+  .options { flex-wrap: wrap; }
+  .audioBar { flex-basis: 100%; }
+  .header { padding-inline: 3vw; }
+  .tools { gap: 2px; }
+  .tools > button { padding: 6px; gap: 4px; }
+  .tools > button svg { width: 16px; }
+  .lyric { margin: 3vh auto; }
+}
+@media(max-width: 370px) {
+  .header img { height: 32px; }
+  .lengths { gap: 4px; }
+  .lengths button { padding: 6px; font-size: 13px; }
+}

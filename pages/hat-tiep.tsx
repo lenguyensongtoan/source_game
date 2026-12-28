@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import Icon from '../components/Icon';
 import Logo from '../components/Logo';
+import { AudioSettings, SongAudio, type Tracks } from '../components/SongAudio';
 import songs from '../src/data/hat-tiep.json';
 import s from '../styles/HatTiep.module.css';
 
@@ -73,8 +74,12 @@ export default function HatTiep() {
   const [hint, setHint] = useState(false);
   const [full, setFull] = useState(false);
   const [picking, setPicking] = useState(false);
+  const [editingMusic, setEditingMusic] = useState(false);
+  const [tracks, setTracks] = useState<Tracks>({});
+  const [duration, setDuration] = useState(45);
   const picker = useRef<HTMLDialogElement>(null);
   const song = order[index];
+  const track = song && tracks[song.title];
   const finished = index === count;
 
   function go(next: number) {
@@ -104,7 +109,7 @@ export default function HatTiep() {
 
   useEffect(() => {
     function keydown(event: KeyboardEvent) {
-      if (picker.current?.open || event.ctrlKey || event.metaKey || event.altKey) return;
+      if (editingMusic || picker.current?.open || event.ctrlKey || event.metaKey || event.altKey) return;
       if (event.repeat) {
         if (event.key === ' ') event.preventDefault();
         return;
@@ -134,6 +139,8 @@ export default function HatTiep() {
         <header className={s.header}>
           <Link href="/" className="brand" aria-label="Về màn chào mừng"><Logo /></Link>
           <div className={s.tools}>
+            <AudioSettings current={song?.title} tracks={tracks} setTracks={setTracks}
+              duration={duration} setDuration={setDuration} onOpenChange={setEditingMusic} />
             <button onClick={() => { picker.current?.showModal(); setPicking(true); }}>
               <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
                 {[1, 11].flatMap(x => [1, 11].map(y => <rect key={x+'-'+y} x={x} y={y} width="6" height="6" rx="1" />))}
@@ -177,8 +184,11 @@ export default function HatTiep() {
             <div className={s.options}>
               {!revealed && <>
                 <button onClick={() => setHint(!hint)}>{hint ? 'Ẩn gợi ý' : 'Gợi ý bài hát'}</button>
-                <Countdown stopped={picking} />
+                <Countdown stopped={picking || editingMusic} />
               </>}
+              <SongAudio
+                key={[duration, track?.file.name, track?.file.lastModified, track?.start].join(':')}
+                track={track} duration={duration} paused={picking || editingMusic} />
             </div>
           </section>
         ) : (
