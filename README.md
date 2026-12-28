@@ -1,6 +1,6 @@
 # DeAI · Một năm cùng nhau
 
-Màn chiếu Year End Party gồm ba mục. Các trò chơi trong [lịch trình](src/data/agenda.json) chạy bên ngoài. Màn chào mừng có thể chiếu trực tiếp ba hạng đầu của cuộc đua.
+Màn chiếu Year End Party gồm ba mục. Đua vịt chạy ở trang ngoài, còn trò đố nhạc mở ở tab riêng từ [lịch trình](src/data/agenda.json). Màn chào mừng có thể chiếu trực tiếp ba hạng đầu của cuộc đua.
 
 | Phím tắt | Màn hình |
 | --- | --- |
@@ -15,6 +15,16 @@ Bấm **Video** hoặc **Shift + F3** để mở màn hình chờ. Khi có hiệ
 Trang dùng bản MP4 đã nén để triển khai trên Vercel. Bản gốc `DeAI_2026_Mot-nam-co-nhau_V4.mp4` chỉ lưu trên máy và được loại khỏi Git cùng gói tải lên Vercel. Người có quyền truy cập trang có thể tải bản trình chiếu.
 
 Nhấn nút toàn màn hình để ẩn thanh điều hướng. Di chuột lên mép trên để hiện lại hoặc nhấn Esc để thoát.
+
+## Hát tiếp nào!
+
+Trong Lịch trình, bấm **Trao giải đua vịt & đố nhạc** lúc 20:00 hoặc mở trực tiếp [Hát tiếp nào!](https://source-game-kohl.vercel.app/hat-tiep). Chọn **Bắt đầu** hoặc **Trộn bài và chơi**. Mỗi dấu hỏi thay cho một từ. Người chơi hát trọn câu, MC nghe và chấm điểm. Game không phát nhạc hay thu âm.
+
+- **Space** bắt đầu, hiện đáp án rồi chuyển câu. Phần bị che hiện màu vàng khi mở đáp án.
+- **G** bật hoặc tắt gợi ý tên bài và ca sĩ. **←** và **→** chuyển câu. **Chọn câu** mở bảng số.
+- **Đếm giờ** chạy 15 giây, có thể tạm dừng. Hết giờ, MC vẫn chủ động mở đáp án.
+
+20 bài được chọn từ [bảng xếp hạng Spotify Việt Nam do Kworb tổng hợp](https://kworb.net/spotify/country/vn_daily.html) ngày 26/12/2026. [Dữ liệu trò chơi](src/data/hat-tiep.json) ghi thứ hạng ngày đó và liên kết nguồn lời cho từng bài. Trong trường `line`, đặt 2–3 từ cần che trong một cặp ngoặc vuông và dùng `\n` để ngắt dòng.
 
 ## Chiếu Top 3 đua vịt
 

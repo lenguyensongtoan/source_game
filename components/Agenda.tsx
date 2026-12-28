@@ -9,10 +9,14 @@ export default function Agenda() {
         className="agenda-list"
         style={{ gridTemplateRows: `repeat(${Math.ceil(agenda.length / 2)}, auto)` }}
       >
-        {agenda.map(({ start, title }) => (
+        {agenda.map(({ start, title, href }) => (
           <li key={start}>
             <time dateTime={start}>{start}</time>
-            <span>{title}</span>
+            {href ? (
+              <a href={href} target="_blank" rel="noopener noreferrer" title="Mở game Hát tiếp nào! trong tab mới">
+                {title} <span aria-hidden="true">↗</span>
+              </a>
+            ) : <span>{title}</span>}
           </li>
         ))}
       </ol>
