@@ -27,3 +27,11 @@ pnpm-debug.log*
 
 # vercel
 .vercel
+
+.next-yep/
+*.tsbuildinfo
+.next-build/
+.env*
+
+# Keep the full-resolution source out of Git.
+/public/videos/DeAI_2026_Mot-nam-co-nhau_V4.mp4

@@ -1,39 +1,30 @@
-# Year End Party 2026
+# DeAI · Một năm cùng nhau
 
-Ứng dụng Next.js để MC điều khiển màn hình sân khấu trong tiệc cuối năm. Từ trang chủ, MC có thể mở lịch chương trình, chọn trò chơi, quay thưởng và phát âm thanh bằng phím tắt.
+Màn chiếu Year End Party gồm ba mục. Các trò chơi trong [lịch trình](src/data/agenda.json) chạy bên ngoài. Màn chào mừng có thể chiếu trực tiếp ba hạng đầu của cuộc đua.
 
-## Chạy trên máy
-
-Cài Node.js từ 20.9.0 trở lên và chạy các lệnh sau trong thư mục project. Lệnh cài đặt dùng `--legacy-peer-deps` vì thư viện vòng quay khai báo React 18, còn project dùng React 19.
-
-```sh
-npm ci --legacy-peer-deps
-npm run dev
-```
-
-Mở [màn hình sân khấu](http://localhost:3000). Để quét mã QR, mở [trang check-in](http://localhost:3000/checkin) và cho phép trình duyệt dùng camera. Danh sách mã đã quét được lưu trong trình duyệt trên thiết bị check-in.
-
-Để chạy bản production, dùng `npm run build` rồi `npm start`.
-
-## Điều khiển sân khấu
-
-| Phím trên trang chủ | Chức năng |
+| Phím tắt | Màn hình |
 | --- | --- |
-| `Shift + F1` | Về màn hình chào |
-| `Shift + F2` | Mở lịch chương trình |
-| `Shift + F3` | Chọn trò chơi |
-| `Shift + F4` | Mở vòng quay may mắn |
-| `Shift + F5` | Mở Memory Wall |
+| Shift + F1 | Chào mừng |
+| Shift + F2 | Lịch trình từ 18:00 đến 22:00 |
+| Shift + F3 | Video tổng kết |
+| Shift + F4 | Chọn hoặc chỉnh vùng Top 3 trên màn chào mừng |
+| Shift + F6 | Dừng chia sẻ và gỡ bảng Top 3 |
 
-Nhấn `M` để phát nhạc mở màn, `C` để chào MC, `V` để phát tiếng vỗ tay và `G` để phát nhạc trò chơi. Phím `T` và `R` bật hai nhóm nhạc của chương trình, còn `E` bật nhạc lô tô. Nhấn lại cùng phím để dừng âm thanh tương ứng.
+Bấm **Video** hoặc **Shift + F3** để mở màn hình chờ. Khi có hiệu lệnh, bấm **Phát video** để bắt đầu [phim tổng kết V4](public/videos/deai-2026-web.mp4) có âm thanh. Phim dài 6 phút 26 giây trong khung 18:33–18:41. Hết phim, trang tự về Chào mừng. Chuyển sang mục khác sẽ dừng phim và đưa về đầu. Khi mở lại mục Video, màn hình chờ sẽ hiện lại.
 
-## Cập nhật nội dung
+Trang dùng bản MP4 đã nén để triển khai trên Vercel. Bản gốc `DeAI_2026_Mot-nam-co-nhau_V4.mp4` chỉ lưu trên máy và được loại khỏi Git cùng gói tải lên Vercel. Người có quyền truy cập trang có thể tải bản trình chiếu.
 
-| Nội dung | Vị trí trong project |
-| --- | --- |
-| Lịch chương trình | [components/Agenda.tsx](components/Agenda.tsx) |
-| Vua tiếng Việt | [Bộ câu hỏi](public/quiz/scramble.json) |
-| Nhìn hình đoán tên | [Bộ câu hỏi](src/data/game2.json) và [thư mục ảnh](public/assets/game2/) |
-| Guess the Logo | [components/GuessLogoGame.tsx](components/GuessLogoGame.tsx) |
-| Liên kết Quiz bên ngoài | [components/MiniGameHub.tsx](components/MiniGameHub.tsx) |
-| Nhạc và hiệu ứng âm thanh | [public/sounds/](public/sounds/) |
+Nhấn nút toàn màn hình để ẩn thanh điều hướng. Di chuột lên mép trên để hiện lại hoặc nhấn Esc để thoát.
+
+## Chiếu Top 3 đua vịt
+
+1. Mở [Random Duck Race](https://randomduckrace.com/vi/) trong một tab Chrome riêng trên máy tính. Khi đua, giữ bảng xếp hạng của game ở vị trí đầu danh sách.
+2. Tại **Chào mừng**, nhấn **Shift + F4** hoặc biểu tượng bục xếp hạng. Bấm **Chọn tab game** và chỉ chia sẻ tab đua vịt. Trình duyệt sẽ yêu cầu cấp quyền. Bản xem trước hiện cả tab trong lúc chọn vùng.
+3. Kéo khoanh đúng ba dòng đầu, gồm thứ hạng và tên. Bấm **Hiện Top 3**. Vùng hình ảnh này cập nhật theo tab game ở góc trên bên phải, giờ tiệc nằm bên dưới. Trang không thu âm, ghi hình ra tệp hay gửi hình ảnh đến máy chủ.
+4. Tránh cuộn, đổi mức thu phóng hoặc chuyển trang trên tab đang chia sẻ. Nếu bố cục game thay đổi, nhấn **Shift + F4** và khoanh lại. Bảng tạm ẩn khi chuyển qua Lịch trình hoặc Video. Bấm **Shift + F6** hoặc dừng chia sẻ trong Chrome khi kết thúc.
+
+## Chạy ứng dụng
+
+Dùng Node.js 22.18+ hoặc 24. Cài đặt bằng `npm ci`, sau đó chạy `npm run dev` và mở [màn chiếu](http://localhost:3000).
+
+Để kiểm tra và chạy bản production, dùng `npm test`, `npm run lint`, `npm run build` rồi `npm start`.

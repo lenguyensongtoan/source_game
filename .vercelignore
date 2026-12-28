@@ -1,0 +1,10 @@
+.env*
+.next/
+.next-build/
+.next-yep/
+*.tsbuildinfo
+node_modules/
+public/assets/
+public/sounds/
+public/bg_welcome.png
+public/videos/DeAI_2026_Mot-nam-co-nhau_V4.mp4
