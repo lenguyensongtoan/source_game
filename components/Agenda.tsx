@@ -13,7 +13,7 @@ export default function Agenda() {
           <li key={start}>
             <time dateTime={start}>{start}</time>
             {href ? (
-              <a href={href} target="_blank" rel="noopener noreferrer" title="Mở game Hát tiếp nào! trong tab mới">
+              <a href={href} target="_blank" rel="noopener noreferrer" title={`Mở ${title} trong tab mới`}>
                 {title} <span aria-hidden="true">↗</span>
               </a>
             ) : <span>{title}</span>}

@@ -1,6 +1,6 @@
 # DeAI · Một năm cùng nhau
 
-Màn chiếu Year End Party gồm ba mục. Đua vịt chạy ở trang ngoài, còn trò đố nhạc mở ở tab riêng từ [lịch trình](src/data/agenda.json). Màn chào mừng có thể chiếu trực tiếp ba hạng đầu của cuộc đua.
+Màn chiếu Year End Party gồm ba mục. Trong [lịch trình](src/data/agenda.json), bấm **Quiz tại bàn** lúc 19:20 để mở [Quiz.com](https://quiz.com/) trong tab mới. Màn chào mừng có thể chiếu trực tiếp ba hạng đầu của cuộc đua vịt.
 
 | Phím tắt | Màn hình |
 | --- | --- |
