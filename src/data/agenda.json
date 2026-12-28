@@ -1,10 +1,11 @@
 [
   { "start": "18:00", "title": "Đón khách & check-in" },
   { "start": "18:30", "title": "Khai mạc & video tổng kết" },
+  { "start": "18:55", "title": "Chụp ảnh tập thể" },
   { "start": "19:00", "title": "Khai tiệc & đua vịt" },
   { "start": "19:20", "title": "Quiz tại bàn" },
   { "start": "20:00", "title": "Trao giải đua vịt & đố nhạc" },
   { "start": "20:50", "title": "Đoán chữ qua hành động" },
-  { "start": "21:05", "title": "Trao giải & chụp ảnh tập thể" },
+  { "start": "21:05", "title": "Trao giải" },
   { "start": "21:50", "title": "Bế mạc" }
 ]
