@@ -24,6 +24,10 @@ export default function Home() {
   const video = useRef<HTMLVideoElement>(null);
   const [videoState, setVideoState] = useState<'cover' | 'playing' | 'error'>('cover');
 
+  function openRules() {
+    rulesDialog.current?.showModal();
+  }
+
   function show(next: Screen) {
     setScreen(next);
     if (next === 'video') return;
@@ -89,7 +93,7 @@ export default function Home() {
                 {title}
               </button>
             ))}
-            <button aria-haspopup="dialog" onClick={() => rulesDialog.current?.showModal()}>
+            <button aria-haspopup="dialog" onClick={openRules}>
               Luật chơi
             </button>
           </nav>
@@ -134,7 +138,7 @@ export default function Home() {
           </form>
         </dialog>
         {screen === 'welcome' && <Welcome />}
-        {screen === 'agenda' && <Agenda />}
+        {screen === 'agenda' && <Agenda onOpenRules={openRules} />}
         <section className="stage-content video" hidden={screen !== 'video'}>
           <video
             ref={video}

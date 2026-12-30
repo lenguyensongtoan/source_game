@@ -3,15 +3,8 @@ import pictures from '../src/data/duoi-hinh.json' with { type: 'json' };
 import photos from '../src/data/nhin-hinh.json' with { type: 'json' };
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import agenda from '../src/data/agenda.json' with { type: 'json' };
 import bank from '../src/data/noi-tiep.json' with { type: 'json' };
 import { advance, bankSize, deal, standings, startMatch } from '../src/noi-tiep.ts';
-
-test('the agenda opens the new game at 19:45', () => {
-  const slot = agenda.find(item => item.start === '19:45');
-  assert.equal(slot.href, '/noi-tiep');
-  assert.match(slot.title, /Nói tiếp nào!/);
-});
 
 test('common ca dao and proverbs each have one short, nonempty answer', () => {
   const lines = Object.values(bank).flat();

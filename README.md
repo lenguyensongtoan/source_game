@@ -1,6 +1,6 @@
 # DeAI · Một năm cùng nhau
 
-Trong [lịch trình](src/data/agenda.json), bấm **Quiz tại bàn** lúc 19:10 để mở [Quiz.com](https://quiz.com/) trong tab mới. Sau **Nói tiếp nào!** lúc 19:45 và **Đoán chữ** lúc 20:30, dành 15 phút cho **Đua vịt & trao giải Top 3** từ 20:45 đến 21:00. MC có 5 phút chuẩn bị cho phần trao giải lúc 21:05.
+Phần **Trao giải cá nhân & Performance** bắt đầu lúc 19:30. Từ 19:50, bấm **Trò chơi giao lưu** trong [lịch trình](src/data/agenda.json) và nhập mã của menu **Luật chơi** để mở danh sách trò chơi. MC chủ động chọn thứ tự và thời lượng từng trò, công bố kết quả và trao giải ngay sau mỗi trò.
 
 | Phím tắt | Màn hình |
 | --- | --- |
@@ -35,7 +35,7 @@ Chọn đội rồi bấm **Bắt đầu**. Mỗi đội nhận 4 câu dễ, 4 c
 
 ## Nói tiếp nào!
 
-Bấm **Nói tiếp nào!** lúc 19:45 hoặc mở [Nói tiếp nào!](http://localhost:3000/noi-tiep). Đường dẫn cũ `/hat-tiep` chuyển sang trò mới. Nhập tên 3 người chơi theo thứ tự thi hoặc giữ tên mặc định, rồi chọn **Trộn câu và bắt đầu**.
+Trong **Luật chơi**, chọn **Nói tiếp nào!** rồi bấm **Mở Nói tiếp nào!** hoặc mở trực tiếp [Nói tiếp nào!](http://localhost:3000/noi-tiep). Đường dẫn cũ `/hat-tiep` chuyển sang trò mới. Nhập tên 3 người chơi theo thứ tự thi hoặc giữ tên mặc định, rồi chọn **Trộn câu và bắt đầu**.
 
 Mỗi người chơi riêng một lượt 15 câu liên tiếp, gồm 5 câu ca dao, 5 câu tục ngữ, 3 câu Đuổi hình bắt chữ và 2 câu Nhìn hình đoán ý. Trong 45 câu của ván không có câu trùng. Mỗi câu đúng được 1 điểm. Game xếp hạng theo tổng điểm, những người cùng đạt điểm cao nhất đồng hạng nhất.
 
@@ -50,7 +50,7 @@ Kho câu hỏi gồm [40 câu ca dao và 70 câu tục ngữ](src/data/noi-tiep.
 
 ## Đua vịt và trao giải Top 3
 
-Lúc 20:45, bấm **Đua vịt & trao giải Top 3** trong lịch trình để mở [Random Duck Race](https://randomduckrace.com/vi/) trong tab mới. MC kiểm tra tên người chơi, cho xuất phát rồi trao giải cho ba người về đích đầu tiên ngay sau cuộc đua.
+Trong **Luật chơi**, chọn **Đua vịt** rồi bấm **Mở đường đua** để mở [Random Duck Race](https://randomduckrace.com/vi/) trong tab mới. MC kiểm tra tên người chơi, cho xuất phát rồi trao giải cho ba người về đích đầu tiên ngay sau cuộc đua.
 
 Nếu muốn chiếu riêng Top 3 trên màn chào mừng trong lúc đua, làm theo các bước sau.
 
