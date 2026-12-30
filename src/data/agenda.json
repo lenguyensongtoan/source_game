@@ -4,6 +4,6 @@
   { "start": "18:55", "title": "Chụp ảnh tập thể" },
   { "start": "19:00", "title": "Khai tiệc" },
   { "start": "19:30", "title": "Trao giải cá nhân & Performance" },
-  { "start": "19:50", "title": "Trò chơi giao lưu", "action": "games", "note": "Trao giải ngay sau mỗi trò" },
+  { "start": "19:50", "title": "Trò chơi giao lưu", "action": "games"},
   { "start": "21:50", "title": "Bế mạc" }
 ]

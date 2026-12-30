@@ -9,7 +9,7 @@ export default function Agenda({ onOpenRules }: { onOpenRules: () => void }) {
         className="agenda-list"
         style={{ gridTemplateRows: `repeat(${Math.ceil(agenda.length / 2)}, auto)` }}
       >
-        {agenda.map(({ start, title, action, note }) => (
+        {agenda.map(({ start, title, action}) => (
           <li key={start}>
             <time dateTime={start}>{start}</time>
             <div>
@@ -18,7 +18,6 @@ export default function Agenda({ onOpenRules }: { onOpenRules: () => void }) {
                   {title} <span aria-hidden="true">↗</span>
                 </button>
               ) : title}
-              {note && <small>{note}</small>}
             </div>
           </li>
         ))}

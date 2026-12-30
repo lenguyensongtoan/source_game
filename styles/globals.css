@@ -312,11 +312,6 @@ svg {
 .agenda-list button span {
   color: var(--gold);
 }
-.agenda-list small {
-  display: block;
-  color: #d1e4f5;
-  font-size: .8em;
-}
 .agenda-list time {
   font-weight: 600;
   color: var(--gold);

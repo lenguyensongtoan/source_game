@@ -17,12 +17,12 @@ test('the group photo appears only once, immediately before dinner', () => {
   assert.equal(agenda.filter(({ title }) => /chụp ảnh tập thể/i.test(title)).length, 1);
 });
 
-test('individual awards and Performance precede one flexible games block with immediate prizes', () => {
+test('individual awards and Performance precede one games block without a prize note', () => {
   assert.equal(agenda.find(item => item.start === '19:30')?.title, 'Trao giải cá nhân & Performance');
   const games = agenda.filter(item => item.action === 'games');
   assert.equal(games.length, 1);
   assert.equal(games[0].start, '19:50');
   assert.equal(games[0].title, 'Trò chơi giao lưu');
-  assert.equal(games[0].note, 'Trao giải ngay sau mỗi trò');
+  assert.equal(games[0].note, undefined);
   assert.equal(agenda.at(-1).title, 'Bế mạc');
 });
