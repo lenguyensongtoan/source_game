@@ -28,7 +28,7 @@ function Ducks() {
   );
 }
 
-export default function GameIllustration({ game }: { game: 'dua-vit' | 'quiz' | 'noi-tiep' | 'doan-chu' }) {
+export default function GameIllustration({ game }: { game: 'dua-vit' | 'quiz' | 'noi-tiep' }) {
   if (game === 'dua-vit') return <Ducks />;
   if (game === 'quiz') return (
     <figure className={s.sample}>
@@ -39,22 +39,11 @@ export default function GameIllustration({ game }: { game: 'dua-vit' | 'quiz' | 
       </div>
     </figure>
   );
-  if (game === 'noi-tiep') return (
+  return (
     <figure className={s.sample}>
       <figcaption>Tục ngữ mẫu</figcaption>
       <p>Chớ thấy sóng cả<br />mà rã <strong>? ?</strong></p>
       <div>Đáp án · <strong>tay chèo</strong></div>
-    </figure>
-  );
-  return (
-    <figure className={s.sample}>
-      <figcaption>Ví dụ minh họa</figcaption>
-      <svg width="38%" viewBox="0 0 120 90" fill="none" stroke="currentColor" strokeWidth="5" aria-hidden="true">
-        <path d="M15 24h18l8-13h36l9 13h19q8 0 8 8v42q0 8-8 8H15q-8 0-8-8V32q0-8 8-8Z" />
-        <circle cx="60" cy="50" r="21" /><path d="M91 37h11" />
-      </svg>
-      <p>Chụp ảnh</p>
-      <div>Giả vờ đưa máy ảnh lên ngắm rồi bấm nút chụp.</div>
     </figure>
   );
 }

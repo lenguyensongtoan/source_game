@@ -2,6 +2,7 @@ import Head from 'next/head';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import BingoExample from '../components/BingoExample';
+import CharadesTimer, { minutesPerTeam } from '../components/CharadesTimer';
 import GameIllustration from '../components/GameIllustration';
 import Icon from '../components/Icon';
 import Logo from '../components/Logo';
@@ -57,7 +58,7 @@ const games = [
     steps: [
       <>Chia thành <strong>3 đội</strong>, mỗi đội <strong>2 người</strong>. Một người diễn, một người đoán.</>,
       <>Người diễn xem từ khóa rồi dùng <strong>cử chỉ và nét mặt</strong> để gợi ý, không được nói.</>,
-      <>Đội <strong>đoán đúng nhiều từ khóa nhất</strong> sẽ thắng.</>,
+      <>Mỗi đội có <strong>{minutesPerTeam} phút</strong> để đoán <strong>10 từ khóa</strong>. Đội đoán đúng nhiều nhất thắng.</>,
     ],
   },
 ] as const;
@@ -117,20 +118,25 @@ export default function Game() {
             <Icon name={full ? 'exit' : 'expand'} />
           </button>
         </header>
-        <section className={s.slide} aria-live="polite" aria-atomic="true">
-          <div className={s.rules}>
+        <section className={s.slide}>
+          <div className={s.rules} aria-live="polite" aria-atomic="true">
             <div className={s.label}>Luật chơi</div>
             <h1>{game.title}</h1>
             <ol>
               {game.steps.map((step, i) => <li key={i}><span>{step}</span></li>)}
             </ol>
+            {game.id === 'doan-chu' && (
+              <p className={s.exampleNote}>Ví dụ với từ “chụp ảnh”, hãy giả vờ đưa máy lên ngắm rồi bấm chụp.</p>
+            )}
             {'href' in game && (
               <a className={`primary ${s.launch}`} href={game.href} target="_blank" rel="noopener noreferrer">
                 {game.action} <Icon name="external" />
               </a>
             )}
           </div>
-          {game.id === 'bingo' ? <BingoExample /> : <GameIllustration game={game.id} />}
+          {game.id === 'bingo' && <BingoExample />}
+          {game.id !== 'bingo' && game.id !== 'doan-chu' && <GameIllustration game={game.id} />}
+          <CharadesTimer visible={game.id === 'doan-chu'} />
         </section>
       </main>
     </>

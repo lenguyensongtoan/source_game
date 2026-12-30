@@ -1,0 +1,62 @@
+.timer {
+  display: grid;
+  justify-items: center;
+  gap: clamp(16px, 3vh, 40px);
+  font-size: clamp(16px, min(1.42vw, 2.8vh), 30px);
+}
+.teams, .controls {
+  display: flex;
+  align-items: center;
+}
+.teams {
+  background: #041329dd;
+  border: 1px solid #bedaff4a;
+  padding: 4px;
+  border-radius: 3em;
+}
+.teams button {
+  font-weight: bold;
+  padding: .5em 1.2em;
+  border-radius: inherit;
+  gap: .25em;
+}
+.teams [aria-pressed="true"] { background: var(--gold); color: #102139; }
+.timer button:disabled { opacity: .55; cursor: default; color: inherit; }
+.dial {
+  width: min(29vw, 47vh, 580px);
+  aspect-ratio: 1;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle, #113659, #06172efa 68%);
+  border-radius: 50%;
+  color: var(--gold);
+  box-shadow: 0 12px 55px #010a1ca6, 0 0 30px #ffda9215;
+  font-size: min(1.8vw, 2.9vh, 36px);
+}
+.dial svg { position: absolute; inset: 0; width: 100%; }
+.dial span { text-transform: uppercase; font-weight: bold; letter-spacing: .18em; }
+.dial strong {
+  font-size: 4.12em;
+  line-height: 1.25;
+  letter-spacing: -.045em;
+  font-variant-numeric: tabular-nums;
+  color: #fff8e8;
+}
+.dial div { font-weight: bold; }
+.dial[data-urgent="true"], .dial[data-urgent="true"] strong { color: #ff9283; }
+.controls { gap: .8em; }
+.controls button { padding: .65em 1.1em; }
+.controls svg { width: 1.15em; height: 1.15em; }
+.reset {
+  border: 1px solid #bedaff66;
+  border-radius: 3em;
+  background: #041329cc;
+}
+@media (max-width: 850px) {
+  .dial { width: min(78vw, 355px); font-size: min(4.85vw, 22px); }
+  .teams button { padding-inline: .8em; }
+  .controls button { padding-inline: .85em; }
+}

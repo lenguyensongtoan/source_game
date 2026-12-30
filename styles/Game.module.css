@@ -206,7 +206,13 @@
   transform: rotate(2deg);
 }
 .sample figcaption { justify-content: center; }
-.sample svg { margin-top: 1.3em; color: var(--gold); }
+.exampleNote {
+  margin: 1.5em 0 0;
+  border-left: 2px solid var(--gold);
+  padding-left: 1em;
+  color: #d1e4f5;
+  font-size: .82em;
+}
 .sample p {
   font: normal 1.85em/1.22 var(--serif);
   margin: .68em 0;

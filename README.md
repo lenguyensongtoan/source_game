@@ -22,7 +22,7 @@ Bấm **Luật chơi** trên thanh điều hướng, nhập mật khẩu 4 số 
 
 - **Bingo** dùng thẻ mẫu số 01. Chọn **Hàng ngang**, **Hàng dọc** hoặc **Đường chéo** để minh họa 5 ô thắng. Nếu nhiều người cùng thắng một lượt và chỉ có một phần quà, MC bốc thăm giữa những người có đường thắng hợp lệ.
 - **Quiz tại bàn** mở Quiz.com để MC tạo phòng và chiếu mã QR của phiên chơi. Mỗi người tham gia bằng điện thoại riêng. Ba người cao điểm nhất nhận quà.
-- **Đoán chữ** có 3 đội, mỗi đội 2 người. Đội đoán đúng nhiều từ nhất thắng.
+- [**Đoán chữ**](http://localhost:3000/game#doan-chu) có 3 đội, mỗi đội 2 người và 3 phút cho 10 từ khóa. Đội đoán đúng nhiều từ nhất thắng. Chọn đội rồi bấm **Bắt đầu**. Đồng hồ chuyển đỏ trong 10 giây cuối và hiện **Hết giờ!** ở 00:00. Nếu đội hoàn thành sớm, bấm **Tạm dừng** rồi chọn đội tiếp theo. **Đặt lại** chỉ áp dụng cho đội đang chọn. Chuyển sang trò khác vẫn giữ đồng hồ chạy, tải lại trang sẽ đặt lại cả ba đội.
 
 ## Nói tiếp nào!
 
