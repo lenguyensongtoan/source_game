@@ -18,7 +18,7 @@ Nhấn nút toàn màn hình để ẩn thanh điều hướng. Di chuột lên 
 
 ## Luật chơi
 
-Bấm **Luật chơi** trên thanh điều hướng để mở [trang luật chơi](http://localhost:3000/game) trong tab mới. Chọn tên trò hoặc dùng phím **←** và **→** để chuyển giữa Bingo, Đua vịt, Quiz tại bàn, Nói tiếp nào! và Đoán chữ. Có thể mở thẳng từng trò bằng địa chỉ trên thanh trình duyệt, ví dụ `/game#quiz`.
+Bấm **Luật chơi** trên thanh điều hướng, nhập mật khẩu 4 số rồi nhấn **Enter** để mở trang trong tab mới. Mã chỉ được kiểm tra ở menu trên trình duyệt. Các đường dẫn trực tiếp vẫn mở được. Chọn tên trò hoặc dùng phím **←** và **→** để chuyển giữa Bingo, Đua vịt, Quiz tại bàn, Nói tiếp nào! và Đoán chữ.
 
 - **Bingo** dùng thẻ mẫu số 01. Chọn **Hàng ngang**, **Hàng dọc** hoặc **Đường chéo** để minh họa 5 ô thắng. Nếu nhiều người cùng thắng một lượt và chỉ có một phần quà, MC bốc thăm giữa những người có đường thắng hợp lệ.
 - **Quiz tại bàn** mở Quiz.com để MC tạo phòng và chiếu mã QR của phiên chơi. Mỗi người tham gia bằng điện thoại riêng. Ba người cao điểm nhất nhận quà.

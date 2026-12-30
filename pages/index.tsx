@@ -8,6 +8,7 @@ import NightSky from '../components/NightSky';
 import Welcome from '../components/Welcome';
 
 const videoSrc = '/videos/deai-2026-web.mp4';
+const rulesPin = '0000';
 const sections = [
   { id: 'welcome', title: 'Chào mừng', key: 'F1' },
   { id: 'agenda', title: 'Lịch trình', key: 'F2' },
@@ -18,6 +19,8 @@ type Screen = (typeof sections)[number]['id'];
 export default function Home() {
   const [screen, setScreen] = useState<Screen>('welcome');
   const [full, setFull] = useState(false);
+  const rulesDialog = useRef<HTMLDialogElement>(null);
+  const [pinError, setPinError] = useState(false);
   const video = useRef<HTMLVideoElement>(null);
   const [videoState, setVideoState] = useState<'cover' | 'playing' | 'error'>('cover');
 
@@ -86,9 +89,9 @@ export default function Home() {
                 {title}
               </button>
             ))}
-            <a href="/game" target="_blank" rel="noopener noreferrer" title="Mở luật chơi trong tab mới">
+            <button aria-haspopup="dialog" onClick={() => rulesDialog.current?.showModal()}>
               Luật chơi
-            </a>
+            </button>
           </nav>
           <div className="stage-controls">
             <button
@@ -103,6 +106,33 @@ export default function Home() {
             <LiveTopThree visible={screen === 'welcome'} />
           </div>
         </header>
+        <dialog ref={rulesDialog} className="rules-pin" aria-labelledby="rules-title"
+          onClose={event => {
+            event.currentTarget.querySelector('form')?.reset();
+            setPinError(false);
+          }}>
+          <form onSubmit={event => {
+            event.preventDefault();
+            const input = event.currentTarget.elements.namedItem('pin') as HTMLInputElement;
+            if (input.value !== rulesPin) {
+              setPinError(true);
+              input.select();
+              return;
+            }
+            rulesDialog.current?.close();
+            window.open('/game', '_blank', 'noopener,noreferrer');
+          }}>
+            <h2 id="rules-title">Luật chơi</h2>
+            <label htmlFor="rules-pin">Nhập mật khẩu 4 số</label>
+            <input id="rules-pin" name="pin" type="password" inputMode="numeric" maxLength={4}
+              autoComplete="off" required aria-invalid={pinError} onChange={() => setPinError(false)} />
+            {pinError && <p role="alert">Sai mật khẩu. Vui lòng thử lại.</p>}
+            <div>
+              <button type="button" onClick={() => rulesDialog.current?.close()}>Hủy</button>
+              <button className="primary" type="submit">Mở luật chơi</button>
+            </div>
+          </form>
+        </dialog>
         {screen === 'welcome' && <Welcome />}
         {screen === 'agenda' && <Agenda />}
         <section className="stage-content video" hidden={screen !== 'video'}>
