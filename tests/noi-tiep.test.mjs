@@ -7,8 +7,8 @@ import agenda from '../src/data/agenda.json' with { type: 'json' };
 import bank from '../src/data/noi-tiep.json' with { type: 'json' };
 import { advance, bankSize, deal, standings, startMatch } from '../src/noi-tiep.ts';
 
-test('the agenda opens the new game at 20:00', () => {
-  const slot = agenda.find(item => item.start === '20:00');
+test('the agenda opens the new game at 19:45', () => {
+  const slot = agenda.find(item => item.start === '19:45');
   assert.equal(slot.href, '/noi-tiep');
   assert.match(slot.title, /Nói tiếp nào!/);
 });
