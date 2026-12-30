@@ -1,6 +1,6 @@
 # DeAI · Một năm cùng nhau
 
-Màn chiếu Year End Party gồm ba mục. Trong [lịch trình](src/data/agenda.json), bấm **Quiz tại bàn** lúc 19:20 để mở [Quiz.com](https://quiz.com/) trong tab mới. Màn chào mừng có thể chiếu trực tiếp ba hạng đầu của cuộc đua vịt.
+Trong [lịch trình](src/data/agenda.json), bấm **Quiz tại bàn** lúc 19:20 để mở [Quiz.com](https://quiz.com/) trong tab mới. Màn chào mừng có thể chiếu trực tiếp ba hạng đầu của cuộc đua vịt.
 
 | Phím tắt | Màn hình |
 | --- | --- |
@@ -15,6 +15,14 @@ Bấm **Video** hoặc **Shift + F3** để mở màn hình chờ. Khi có hiệ
 Trang dùng bản MP4 đã nén để triển khai trên Vercel. Bản gốc `DeAI_2026_Mot-nam-co-nhau_V4.mp4` chỉ lưu trên máy và được loại khỏi Git cùng gói tải lên Vercel. Người có quyền truy cập trang có thể tải bản trình chiếu.
 
 Nhấn nút toàn màn hình để ẩn thanh điều hướng. Di chuột lên mép trên để hiện lại hoặc nhấn Esc để thoát.
+
+## Luật chơi
+
+Bấm **Luật chơi** trên thanh điều hướng để mở [trang luật chơi](http://localhost:3000/game) trong tab mới. Chọn tên trò hoặc dùng phím **←** và **→** để chuyển giữa Bingo, Đua vịt, Quiz tại bàn, Hát tiếp nào! và Đoán chữ. Có thể mở thẳng từng trò bằng địa chỉ trên thanh trình duyệt, ví dụ `/game#quiz`.
+
+- **Bingo** dùng thẻ mẫu số 01. Chọn **Hàng ngang**, **Hàng dọc** hoặc **Đường chéo** để minh họa 5 ô thắng. Nếu nhiều người cùng thắng một lượt và chỉ có một phần quà, MC bốc thăm giữa những người có đường thắng hợp lệ.
+- **Quiz tại bàn** mở Quiz.com để MC tạo phòng và chiếu mã QR của phiên chơi. Mỗi người tham gia bằng điện thoại riêng. Ba người cao điểm nhất nhận quà.
+- **Đoán chữ** có 3 đội, mỗi đội 2 người. Đội đoán đúng nhiều từ nhất thắng.
 
 ## Hát tiếp nào!
 

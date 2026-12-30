@@ -86,6 +86,9 @@ export default function Home() {
                 {title}
               </button>
             ))}
+            <a href="/game" target="_blank" rel="noopener noreferrer" title="Mở luật chơi trong tab mới">
+              Luật chơi
+            </a>
           </nav>
           <div className="stage-controls">
             <button
