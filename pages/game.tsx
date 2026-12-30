@@ -21,17 +21,6 @@ const games = [
     ],
   },
   {
-    id: 'dua-vit',
-    title: 'Đua vịt',
-    steps: [
-      <>Mỗi người có <strong>một chú vịt</strong> mang tên mình. Kiểm tra tên trước khi xuất phát.</>,
-      <>Khi MC cho xuất phát, vịt sẽ <strong>tự bơi</strong>. Cả bàn cùng cổ vũ nhé!</>,
-      <>Theo dõi bảng xếp hạng để xem <strong>3 chú vịt về đích đầu tiên</strong>.</>,
-    ],
-    href: 'https://randomduckrace.com/vi/',
-    action: 'Mở đường đua',
-  },
-  {
     id: 'quiz',
     title: 'Quiz tại bàn',
     steps: [
@@ -61,6 +50,17 @@ const games = [
       <>Người diễn xem từ khóa rồi dùng <strong>cử chỉ và nét mặt</strong> để gợi ý, không được nói.</>,
       <>Mỗi đội có <strong>{minutesPerTeam} phút</strong> để đoán <strong>{perTeam} từ khóa</strong>. Đội đoán đúng nhiều nhất thắng.</>,
     ],
+  },
+  {
+    id: 'dua-vit',
+    title: 'Đua vịt',
+    steps: [
+      <>Mỗi người có <strong>một chú vịt</strong> mang tên mình. Kiểm tra tên trước khi xuất phát.</>,
+      <>Khi MC cho xuất phát, vịt sẽ <strong>tự bơi</strong>. Cả bàn cùng cổ vũ nhé!</>,
+      <>Chủ nhân của <strong>3 chú vịt về đích đầu tiên</strong> nhận giải ngay sau cuộc đua.</>,
+    ],
+    href: 'https://randomduckrace.com/vi/',
+    action: 'Mở đường đua',
   },
 ] as const;
 

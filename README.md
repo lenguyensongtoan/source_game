@@ -1,6 +1,6 @@
 # DeAI · Một năm cùng nhau
 
-Trong [lịch trình](src/data/agenda.json), bấm **Quiz tại bàn** lúc 19:20 để mở [Quiz.com](https://quiz.com/) trong tab mới. Màn chào mừng có thể chiếu trực tiếp ba hạng đầu của cuộc đua vịt.
+Trong [lịch trình](src/data/agenda.json), bấm **Quiz tại bàn** lúc 19:20 để mở [Quiz.com](https://quiz.com/) trong tab mới. Đua vịt là trò cuối cùng, diễn ra từ 21:35 đến 21:50, gồm cả phần trao giải Top 3.
 
 | Phím tắt | Màn hình |
 | --- | --- |
@@ -18,7 +18,7 @@ Nhấn nút toàn màn hình để ẩn thanh điều hướng. Di chuột lên 
 
 ## Luật chơi
 
-Bấm **Luật chơi** trên thanh điều hướng, nhập mật khẩu 4 số rồi nhấn **Enter** để mở trang trong tab mới. Mã chỉ được kiểm tra ở menu trên trình duyệt. Các đường dẫn trực tiếp vẫn mở được. Chọn tên trò hoặc dùng phím **←** và **→** để chuyển giữa Bingo, Đua vịt, Quiz tại bàn, Nói tiếp nào! và Đoán chữ.
+Bấm **Luật chơi** trên thanh điều hướng, nhập mật khẩu 4 số rồi nhấn **Enter** để mở trang trong tab mới. Mã chỉ được kiểm tra ở menu trên trình duyệt. Các đường dẫn trực tiếp vẫn mở được. Chọn tên trò hoặc dùng phím **←** và **→** để chuyển giữa Bingo, Quiz tại bàn, Nói tiếp nào!, Đoán chữ và Đua vịt.
 
 - **Bingo** dùng thẻ mẫu số 01. Chọn **Hàng ngang**, **Hàng dọc** hoặc **Đường chéo** để minh họa 5 ô thắng. Nếu nhiều người cùng thắng một lượt và chỉ có một phần quà, MC bốc thăm giữa những người có đường thắng hợp lệ.
 - **Quiz tại bàn** mở Quiz.com để MC tạo phòng và chiếu mã QR của phiên chơi. Mỗi người tham gia bằng điện thoại riêng. Ba người cao điểm nhất nhận quà.
@@ -35,7 +35,7 @@ Chọn đội rồi bấm **Bắt đầu**. Mỗi đội nhận 4 câu dễ, 4 c
 
 ## Nói tiếp nào!
 
-Bấm **Trao giải đua vịt & Nói tiếp nào!** lúc 20:00 hoặc mở [Nói tiếp nào!](http://localhost:3000/noi-tiep). Đường dẫn cũ `/hat-tiep` chuyển sang trò mới. Nhập tên 3 người chơi theo thứ tự thi hoặc giữ tên mặc định, rồi chọn **Trộn câu và bắt đầu**.
+Bấm **Nói tiếp nào!** lúc 20:00 hoặc mở [Nói tiếp nào!](http://localhost:3000/noi-tiep). Đường dẫn cũ `/hat-tiep` chuyển sang trò mới. Nhập tên 3 người chơi theo thứ tự thi hoặc giữ tên mặc định, rồi chọn **Trộn câu và bắt đầu**.
 
 Mỗi người chơi riêng một lượt 15 câu liên tiếp, gồm 5 câu ca dao, 5 câu tục ngữ, 3 câu Đuổi hình bắt chữ và 2 câu Nhìn hình đoán ý. Trong 45 câu của ván không có câu trùng. Mỗi câu đúng được 1 điểm. Game xếp hạng theo tổng điểm, những người cùng đạt điểm cao nhất đồng hạng nhất.
 
@@ -48,9 +48,13 @@ Mỗi người chơi riêng một lượt 15 câu liên tiếp, gồm 5 câu ca 
 
 Kho câu hỏi gồm [40 câu ca dao và 70 câu tục ngữ](src/data/noi-tiep.json), [36 câu đố bằng tranh](src/data/duoi-hinh.json) và [23 câu hỏi ảnh](src/data/nhin-hinh.json). Đặt phần cần đoán của câu chữ trong ngoặc vuông. Câu hình dùng đáp án đầy đủ. [Ảnh dùng khi chơi](public/noi-tiep) gồm bản WebP của các ảnh cũ và [tranh tạo bằng ImageGen](docs/noi-tiep-prompts.md).
 
-## Chiếu Top 3 đua vịt
+## Đua vịt và trao giải Top 3
 
-1. Mở [Random Duck Race](https://randomduckrace.com/vi/) trong một tab Chrome riêng trên máy tính. Khi đua, giữ bảng xếp hạng của game ở vị trí đầu danh sách.
+Lúc 21:35, bấm **Đua vịt & trao giải Top 3** trong lịch trình để mở [Random Duck Race](https://randomduckrace.com/vi/) trong tab mới. MC kiểm tra tên người chơi, cho xuất phát rồi trao giải cho ba người về đích đầu tiên trước khi bế mạc lúc 21:50.
+
+Nếu muốn chiếu riêng Top 3 trên màn chào mừng trong lúc đua, làm theo các bước sau.
+
+1. Dùng Chrome trên máy tính. Khi đua, giữ bảng xếp hạng của game ở vị trí đầu danh sách.
 2. Tại **Chào mừng**, nhấn **Shift + F4** hoặc biểu tượng bục xếp hạng. Bấm **Chọn tab game** và chỉ chia sẻ tab đua vịt. Trình duyệt sẽ yêu cầu cấp quyền. Bản xem trước hiện cả tab trong lúc chọn vùng.
 3. Kéo khoanh đúng ba dòng đầu, gồm thứ hạng và tên. Bấm **Hiện Top 3**. Vùng hình ảnh này cập nhật theo tab game ở góc trên bên phải, giờ tiệc nằm bên dưới. Trang không thu âm, ghi hình ra tệp hay gửi hình ảnh đến máy chủ.
 4. Tránh cuộn, đổi mức thu phóng hoặc chuyển trang trên tab đang chia sẻ. Nếu bố cục game thay đổi, nhấn **Shift + F4** và khoanh lại. Bảng tạm ẩn khi chuyển qua Lịch trình hoặc Video. Bấm **Shift + F6** hoặc dừng chia sẻ trong Chrome khi kết thúc.
