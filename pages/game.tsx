@@ -2,7 +2,8 @@ import Head from 'next/head';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import BingoExample from '../components/BingoExample';
-import CharadesTimer, { minutesPerTeam } from '../components/CharadesTimer';
+import CharadesTimer from '../components/CharadesTimer';
+import { minutesPerTeam, perTeam } from '../src/doan-chu';
 import GameIllustration from '../components/GameIllustration';
 import Icon from '../components/Icon';
 import Logo from '../components/Logo';
@@ -56,9 +57,9 @@ const games = [
     id: 'doan-chu',
     title: 'Đoán chữ',
     steps: [
-      <>Chia thành <strong>3 đội</strong>, mỗi đội <strong>2 người</strong>. Một người diễn, một người đoán.</>,
+      <>Chia thành <strong>3 đội</strong>, mỗi đội <strong>2 người</strong>. Người đoán quay lưng với màn hình.</>,
       <>Người diễn xem từ khóa rồi dùng <strong>cử chỉ và nét mặt</strong> để gợi ý, không được nói.</>,
-      <>Mỗi đội có <strong>{minutesPerTeam} phút</strong> để đoán <strong>10 từ khóa</strong>. Đội đoán đúng nhiều nhất thắng.</>,
+      <>Mỗi đội có <strong>{minutesPerTeam} phút</strong> để đoán <strong>{perTeam} từ khóa</strong>. Đội đoán đúng nhiều nhất thắng.</>,
     ],
   },
 ] as const;
@@ -119,24 +120,25 @@ export default function Game() {
           </button>
         </header>
         <section className={s.slide}>
-          <div className={s.rules} aria-live="polite" aria-atomic="true">
-            <div className={s.label}>Luật chơi</div>
-            <h1>{game.title}</h1>
-            <ol>
-              {game.steps.map((step, i) => <li key={i}><span>{step}</span></li>)}
-            </ol>
-            {game.id === 'doan-chu' && (
-              <p className={s.exampleNote}>Ví dụ với từ “chụp ảnh”, hãy giả vờ đưa máy lên ngắm rồi bấm chụp.</p>
-            )}
-            {'href' in game && (
-              <a className={`primary ${s.launch}`} href={game.href} target="_blank" rel="noopener noreferrer">
-                {game.action} <Icon name="external" />
-              </a>
-            )}
-          </div>
+          <CharadesTimer visible={game.id === 'doan-chu'}>
+            <div className={s.rules} aria-live="polite" aria-atomic="true">
+              <div className={s.label}>Luật chơi</div>
+              <h1>{game.title}</h1>
+              <ol>
+                {game.steps.map((step, i) => <li key={i}><span>{step}</span></li>)}
+              </ol>
+              {game.id === 'doan-chu' && (
+                <p className={s.exampleNote}>Mỗi lượt có 4 câu dễ, 4 câu vừa và 2 câu khó. Mỗi từ đoán đúng được 1 điểm.</p>
+              )}
+              {'href' in game && (
+                <a className={`primary ${s.launch}`} href={game.href} target="_blank" rel="noopener noreferrer">
+                  {game.action} <Icon name="external" />
+                </a>
+              )}
+            </div>
+          </CharadesTimer>
           {game.id === 'bingo' && <BingoExample />}
           {game.id !== 'bingo' && game.id !== 'doan-chu' && <GameIllustration game={game.id} />}
-          <CharadesTimer visible={game.id === 'doan-chu'} />
         </section>
       </main>
     </>

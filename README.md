@@ -22,7 +22,16 @@ Bấm **Luật chơi** trên thanh điều hướng, nhập mật khẩu 4 số 
 
 - **Bingo** dùng thẻ mẫu số 01. Chọn **Hàng ngang**, **Hàng dọc** hoặc **Đường chéo** để minh họa 5 ô thắng. Nếu nhiều người cùng thắng một lượt và chỉ có một phần quà, MC bốc thăm giữa những người có đường thắng hợp lệ.
 - **Quiz tại bàn** mở Quiz.com để MC tạo phòng và chiếu mã QR của phiên chơi. Mỗi người tham gia bằng điện thoại riêng. Ba người cao điểm nhất nhận quà.
-- [**Đoán chữ**](http://localhost:3000/game#doan-chu) có 3 đội, mỗi đội 2 người và 3 phút cho 10 từ khóa. Đội đoán đúng nhiều từ nhất thắng. Chọn đội rồi bấm **Bắt đầu**. Đồng hồ chuyển đỏ trong 10 giây cuối và hiện **Hết giờ!** ở 00:00. Nếu đội hoàn thành sớm, bấm **Tạm dừng** rồi chọn đội tiếp theo. **Đặt lại** chỉ áp dụng cho đội đang chọn. Chuyển sang trò khác vẫn giữ đồng hồ chạy, tải lại trang sẽ đặt lại cả ba đội.
+- [**Đoán chữ**](http://localhost:3000/game#doan-chu) có 3 đội, mỗi đội 2 người và 3 phút cho 10 từ khóa. Người đoán quay lưng với màn hình. Người diễn nhìn từ khóa và chỉ dùng cử chỉ, nét mặt.
+
+## Điều khiển Đoán chữ
+
+Chọn đội rồi bấm **Bắt đầu**. Mỗi đội nhận 4 câu dễ, 4 câu vừa và 2 câu khó từ [kho 300 từ khóa](src/data/doan-chu.json). Câu đầu luôn dễ và mỗi nửa lượt có một câu khó. Ba đội không trùng từ khóa.
+
+- **Đúng +1** cộng 1 điểm, **Bỏ qua** không cộng điểm. Cả hai nút đều chuyển câu. **Hoàn tác** cho phép chấm lại câu gần nhất khi vẫn còn thời gian.
+- **Tạm dừng** ẩn từ khóa và cho phép đổi đội. **Tiếp tục** hiện lại đúng từ đang chơi. Đồng hồ chuyển đỏ trong 10 giây cuối. Khi hết giờ hoặc hết 10 câu, chọn đội tiếp theo.
+- Khi cả ba đội chơi xong, màn hình hiện điểm từng đội và đội thắng. Nếu bằng điểm cao nhất, các đội đồng hạng nhất. **Chơi ván mới** trộn lại đề và tránh 30 từ của ván vừa xong.
+- **Đặt lại** xóa điểm, thời gian và bộ từ của riêng đội đang chọn. Chuyển mục luật chơi vẫn giữ đồng hồ chạy. Tải lại trang sẽ xóa tiến độ cả ba đội.
 
 ## Nói tiếp nào!
 
