@@ -28,7 +28,7 @@ function Ducks() {
   );
 }
 
-export default function GameIllustration({ game }: { game: 'dua-vit' | 'quiz' | 'hat-tiep' | 'doan-chu' }) {
+export default function GameIllustration({ game }: { game: 'dua-vit' | 'quiz' | 'noi-tiep' | 'doan-chu' }) {
   if (game === 'dua-vit') return <Ducks />;
   if (game === 'quiz') return (
     <figure className={s.sample}>
@@ -39,11 +39,11 @@ export default function GameIllustration({ game }: { game: 'dua-vit' | 'quiz' | 
       </div>
     </figure>
   );
-  if (game === 'hat-tiep') return (
+  if (game === 'noi-tiep') return (
     <figure className={s.sample}>
-      <figcaption>Câu hát mẫu</figcaption>
-      <p>Đêm nay cả nhà<br />cùng <strong>? ?</strong></p>
-      <div>Đáp án · <strong>nâng ly</strong></div>
+      <figcaption>Tục ngữ mẫu</figcaption>
+      <p>Chớ thấy sóng cả<br />mà rã <strong>? ?</strong></p>
+      <div>Đáp án · <strong>tay chèo</strong></div>
     </figure>
   );
   return (

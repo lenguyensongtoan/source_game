@@ -41,15 +41,15 @@ const games = [
     action: 'Mở Quiz.com',
   },
   {
-    id: 'hat-tiep',
-    title: 'Hát tiếp nào!',
+    id: 'noi-tiep',
+    title: 'Nói tiếp nào!',
     steps: [
-      <>Đọc câu hát trên màn hình. Mỗi dấu <strong>?</strong> thay cho <strong>một từ</strong> bị che.</>,
-      <>Khi MC bắt đầu đếm giờ, bạn có <strong>15 giây</strong> để hát trọn câu, kể cả phần còn thiếu.</>,
-      <>MC mở đáp án và chấm điểm. Hát <strong>đúng lời</strong> để ghi điểm!</>,
+      <><strong>3 người</strong> thi cá nhân. Mỗi người trả lời <strong>15 câu liên tiếp</strong> rồi chuyển lượt.</>,
+      <>Mỗi lượt có <strong>5 câu ca dao, 5 câu tục ngữ</strong>, 3 câu Đuổi hình bắt chữ và 2 câu Nhìn hình đoán ý.</>,
+      <>Mỗi câu đúng được <strong>1 điểm</strong>. Những người cùng đạt điểm cao nhất đều thắng.</>,
     ],
-    href: '/hat-tiep',
-    action: 'Mở Hát tiếp nào!',
+    href: '/noi-tiep',
+    action: 'Mở Nói tiếp nào!',
   },
   {
     id: 'doan-chu',
@@ -69,7 +69,8 @@ export default function Game() {
 
   useEffect(() => {
     function currentIndex() {
-      return Math.max(0, games.findIndex(({ id }) => id === location.hash.slice(1)));
+      const selected = location.hash === '#hat-tiep' ? 'noi-tiep' : location.hash.slice(1);
+      return Math.max(0, games.findIndex(({ id }) => id === selected));
     }
     function selectGame() {
       setIndex(currentIndex());

@@ -18,24 +18,26 @@ Nhấn nút toàn màn hình để ẩn thanh điều hướng. Di chuột lên 
 
 ## Luật chơi
 
-Bấm **Luật chơi** trên thanh điều hướng để mở [trang luật chơi](http://localhost:3000/game) trong tab mới. Chọn tên trò hoặc dùng phím **←** và **→** để chuyển giữa Bingo, Đua vịt, Quiz tại bàn, Hát tiếp nào! và Đoán chữ. Có thể mở thẳng từng trò bằng địa chỉ trên thanh trình duyệt, ví dụ `/game#quiz`.
+Bấm **Luật chơi** trên thanh điều hướng để mở [trang luật chơi](http://localhost:3000/game) trong tab mới. Chọn tên trò hoặc dùng phím **←** và **→** để chuyển giữa Bingo, Đua vịt, Quiz tại bàn, Nói tiếp nào! và Đoán chữ. Có thể mở thẳng từng trò bằng địa chỉ trên thanh trình duyệt, ví dụ `/game#quiz`.
 
 - **Bingo** dùng thẻ mẫu số 01. Chọn **Hàng ngang**, **Hàng dọc** hoặc **Đường chéo** để minh họa 5 ô thắng. Nếu nhiều người cùng thắng một lượt và chỉ có một phần quà, MC bốc thăm giữa những người có đường thắng hợp lệ.
 - **Quiz tại bàn** mở Quiz.com để MC tạo phòng và chiếu mã QR của phiên chơi. Mỗi người tham gia bằng điện thoại riêng. Ba người cao điểm nhất nhận quà.
 - **Đoán chữ** có 3 đội, mỗi đội 2 người. Đội đoán đúng nhiều từ nhất thắng.
 
-## Hát tiếp nào!
+## Nói tiếp nào!
 
-Trong Lịch trình, bấm **Trao giải đua vịt & đố nhạc** lúc 20:00 hoặc mở trực tiếp [Hát tiếp nào!](https://source-game-kohl.vercel.app/hat-tiep). Chọn **Bắt đầu** hoặc **Trộn bài và chơi**. Mỗi dấu hỏi thay cho một từ. Người chơi hát trọn câu, MC nghe và chấm điểm. Game không thu âm.
+Bấm **Trao giải đua vịt & Nói tiếp nào!** lúc 20:00 hoặc mở [Nói tiếp nào!](http://localhost:3000/noi-tiep). Đường dẫn cũ `/hat-tiep` chuyển sang trò mới. Nhập tên 3 người chơi theo thứ tự thi hoặc giữ tên mặc định, rồi chọn **Trộn câu và bắt đầu**.
 
-- **Space** bắt đầu, hiện đáp án rồi chuyển câu. Phần bị che hiện màu vàng khi mở đáp án.
-- **G** bật hoặc tắt gợi ý tên bài và ca sĩ. **←** và **→** chuyển câu. **Chọn câu** mở bảng số.
-- **Đếm giờ** chạy 15 giây, có thể tạm dừng. Hết giờ, MC vẫn chủ động mở đáp án.
-- **♫ Nhạc nền** phát nhạc chung từ `public/sounds/gaming.mp3` trong 45 giây, độc lập với đếm giờ. Nhấn lại để tạm dừng hoặc tiếp tục. **↺** phát lại đoạn đó. Mở đáp án vẫn giữ nhạc, chuyển câu sẽ dừng nhạc.
+Mỗi người chơi riêng một lượt 15 câu liên tiếp, gồm 5 câu ca dao, 5 câu tục ngữ, 3 câu Đuổi hình bắt chữ và 2 câu Nhìn hình đoán ý. Trong 45 câu của ván không có câu trùng. Mỗi câu đúng được 1 điểm. Game xếp hạng theo tổng điểm, những người cùng đạt điểm cao nhất đồng hạng nhất.
 
-Trước khi chiếu, mở **♫ Nhạc** để chọn 30, 45, 60 giây hoặc cả bài. MC có thể chọn bản beat riêng cho từng câu và đặt giây bắt đầu. Khi đã gắn tệp, bấm **♫ Phát bài** trong câu tương ứng. Để ghép hàng loạt, đặt tên theo tên bài hoặc số thứ tự ban đầu như `01.mp3`, `02.mp3`. Trộn câu vẫn giữ đúng tệp theo bài. Tệp phát trên máy của MC, không gửi lên máy chủ. Tải lại trang hoặc đóng tab sẽ xóa các lựa chọn này.
+- **Space** mở đáp án. MC nghe câu trả lời, nhấn **D** nếu đúng hoặc **S** nếu sai để chấm và chuyển câu. Với ca dao và tục ngữ có nhiều dị bản, MC quyết định chấp nhận cách nói tương đương.
+- **←** quay lại chấm câu trước, kể cả ở màn chuyển lượt hoặc màn kết quả.
+- **Đếm giờ** chạy 15 giây khi MC bấm. Có thể tạm dừng, bật gợi ý chữ đầu hoặc bật nhạc nền. Hết giờ MC vẫn chủ động mở đáp án.
+- Sau mỗi lượt, nhấn **Bắt đầu lượt** hoặc **Space** khi người tiếp theo đã sẵn sàng. Chọn **Chơi ván mới** để giữ tên và trộn bộ câu khác.
+- **Đuổi hình bắt chữ** có 2 tranh gợi ý gián tiếp và 1 tranh che ô trong mỗi lượt. Đoán trọn câu theo tranh. MC có thể mở tranh minh họa rõ hơn hoặc bỏ các ô che.
+- **Nhìn hình đoán ý** có câu hỏi riêng cho từng ảnh cũ. Các bản sao của cùng một ảnh không xuất hiện chung trong một ván.
 
-20 bài được chọn từ [bảng xếp hạng Spotify Việt Nam do Kworb tổng hợp](https://kworb.net/spotify/country/vn_daily.html) ngày 26/12/2026. [Dữ liệu trò chơi](src/data/hat-tiep.json) ghi thứ hạng ngày đó và liên kết nguồn lời cho từng bài. Trong trường `line`, đặt 2–3 từ cần che trong một cặp ngoặc vuông và dùng `\n` để ngắt dòng.
+Kho câu hỏi gồm [40 câu ca dao và 70 câu tục ngữ](src/data/noi-tiep.json), [36 câu đố bằng tranh](src/data/duoi-hinh.json) và [23 câu hỏi ảnh](src/data/nhin-hinh.json). Đặt phần cần đoán của câu chữ trong ngoặc vuông. Câu hình dùng đáp án đầy đủ. [Ảnh dùng khi chơi](public/noi-tiep) gồm bản WebP của các ảnh cũ và [tranh tạo bằng ImageGen](docs/noi-tiep-prompts.md).
 
 ## Chiếu Top 3 đua vịt
 

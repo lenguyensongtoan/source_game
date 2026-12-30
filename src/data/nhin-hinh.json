@@ -1,0 +1,146 @@
+[
+  {
+    "image": "/noi-tiep/i1.webp",
+    "prompt": "Đoàn người đang tham gia hoạt động gì?",
+    "line": "Leo núi",
+    "alt": "Một đoàn người đi bộ trên đường mòn dốc đá.",
+    "pair": "i1-q20"
+  },
+  {
+    "image": "/noi-tiep/q20.webp",
+    "prompt": "Người đi đầu đang che nắng bằng loại mũ nào?",
+    "line": "Mũ lưỡi trai",
+    "alt": "Một người đội mũ trắng dẫn đoàn trên đường núi.",
+    "pair": "i1-q20"
+  },
+  {
+    "image": "/noi-tiep/q07.webp",
+    "prompt": "Những món đồ chơi này thường được bán trong hộp giấu mẫu. Đó là hộp gì?",
+    "line": "Hộp mù",
+    "alt": "Những con thú bông nhiều màu trong giỏ."
+  },
+  {
+    "image": "/noi-tiep/q09.webp",
+    "prompt": "Trong câu tiếng Anh trên ảnh, từ nào có nghĩa là “tuyệt đối”?",
+    "line": "Absolute",
+    "alt": "Một người ngồi trên ghế với hai bàn tay giơ cao.",
+    "pair": "q09-q29"
+  },
+  {
+    "image": "/noi-tiep/q15.webp",
+    "prompt": "Quả bóng được ném về phía vật dụng nào?",
+    "line": "Cái chậu",
+    "alt": "Nhóm người đứng quanh một vật dụng màu hồng.",
+    "pair": "q15-q33"
+  },
+  {
+    "image": "/noi-tiep/q21.webp",
+    "prompt": "Đồ vật này gợi cách gọi vui nào cho người chưa từng trải?",
+    "line": "Tấm chiếu mới",
+    "alt": "Một tấm chiếu có in câu nói chơi chữ."
+  },
+  {
+    "image": "/noi-tiep/q22.webp",
+    "prompt": "Người đứng giữa ảnh đội loại mũ gì?",
+    "line": "Mũ cối",
+    "alt": "Một người mặc đồng phục đưa vật nhỏ lên miệng."
+  },
+  {
+    "image": "/noi-tiep/q23.webp",
+    "prompt": "Câu nhắc nhở mở đầu bằng “Anh” của vị trọng tài này là gì?",
+    "line": "Anh nhắc em",
+    "alt": "Trọng tài cầm thẻ và nói với cầu thủ."
+  },
+  {
+    "image": "/noi-tiep/q24.webp",
+    "prompt": "Hai vận động viên đang chơi môn gì?",
+    "line": "Pickleball",
+    "alt": "Hai người cầm vợt đặc trên sân, bóng vàng có lỗ."
+  },
+  {
+    "image": "/noi-tiep/q25.webp",
+    "prompt": "Thành ngữ nào chỉ việc gán cho người khác lời họ chưa nói?",
+    "line": "Nhét chữ vào mồm",
+    "alt": "Hai người ép một dải giấy ghi lời nói trước miệng người khác."
+  },
+  {
+    "image": "/noi-tiep/q26.webp",
+    "prompt": "Nói vui thế nào khi được phục vụ sung sướng như bậc đế vương?",
+    "line": "Vua chúa ngày xưa cũng chỉ đến thế là cùng",
+    "alt": "Một vị vua ngồi trên kiệu, xung quanh có người hầu."
+  },
+  {
+    "image": "/noi-tiep/q27.webp",
+    "prompt": "Quanh chân búp bê, loài nào mọc thành từng cụm có mũ nâu?",
+    "line": "Nấm",
+    "alt": "Búp bê mắt tròn trong trang phục màu xanh lá."
+  },
+  {
+    "image": "/noi-tiep/q28.webp",
+    "prompt": "Khen bạn bày mưu giỏi bằng câu đùa nào về chiếc quạt?",
+    "line": "Thua Gia Cát Lượng mỗi cái quạt",
+    "alt": "Một quân sư thời Tam Quốc cầm quạt lông."
+  },
+  {
+    "image": "/noi-tiep/q29.webp",
+    "prompt": "Dịch cụm từ trên ảnh theo cách nói vui của dân mê phim.",
+    "line": "Tuyệt đối điện ảnh",
+    "alt": "Ảnh đen trắng kèm chữ Absolute Cinema.",
+    "pair": "q09-q29"
+  },
+  {
+    "image": "/noi-tiep/q30.webp",
+    "prompt": "Câu thách thức nào dành cho người đang sợ và muốn rút lui?",
+    "line": "Ai sợ thì đi về",
+    "alt": "Người trên sân khấu chỉ về phía cửa ra."
+  },
+  {
+    "image": "/noi-tiep/q31.webp",
+    "prompt": "Nhìn hai món trên tay, bạn sẽ hỏi thăm cô gái thế nào?",
+    "line": "Cơm nước gì chưa người đẹp",
+    "alt": "Cô gái cầm nồi cơm và cốc nước."
+  },
+  {
+    "image": "/noi-tiep/q32.webp",
+    "prompt": "Lá cờ đỏ với những ngôi sao vàng phía bên phải là của nước nào?",
+    "line": "Trung Quốc",
+    "alt": "Hai lá cờ trên nền thành phố ven biển."
+  },
+  {
+    "image": "/noi-tiep/q33.webp",
+    "prompt": "Câu thanh minh có hai vế, đều bắt đầu bằng “Đã”, là gì?",
+    "line": "Đã làm gì đâu? Đã chạm vào đâu?",
+    "alt": "Một nhóm bạn đang chơi ném bóng.",
+    "pair": "q15-q33"
+  },
+  {
+    "image": "/noi-tiep/q34.webp",
+    "prompt": "Sắc lá trên con phố này gợi mùa nào ở thủ đô Việt Nam?",
+    "line": "Mùa thu Hà Nội",
+    "alt": "Một con đường rợp bóng cây lá vàng."
+  },
+  {
+    "image": "/noi-tiep/q35.webp",
+    "prompt": "Loại nhựa làm ống trong ảnh được viết tắt bằng bốn chữ gì?",
+    "line": "HDPE",
+    "alt": "Một người giới thiệu những ống nhựa đen có sọc xanh."
+  },
+  {
+    "image": "/noi-tiep/q36.webp",
+    "prompt": "Đọc liên tiếp tên ba bó rau này thành tiếng cười gì?",
+    "line": "Hẹ hẹ hẹ",
+    "alt": "Ba bó rau lá dài giống nhau."
+  },
+  {
+    "image": "/noi-tiep/q37.webp",
+    "prompt": "Câu nào mô tả chiếc ví sau một đợt mua sắm quá tay?",
+    "line": "Còn cái nịt",
+    "alt": "Trong ví chỉ còn một vòng dây thun."
+  },
+  {
+    "image": "/noi-tiep/q38.webp",
+    "prompt": "Vật gì dưới gầm xe cũng hay được ví với lựa chọn thứ hai?",
+    "line": "Lốp dự phòng",
+    "alt": "Một chiếc bánh xe nằm ngang dưới gầm xe."
+  }
+]
