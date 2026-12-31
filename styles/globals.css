@@ -103,23 +103,7 @@ svg {
   min-height: clamp(86px, 12vh, 124px);
 }
 .brand {
-  position: relative;
-  isolation: isolate;
   justify-self: start;
-}
-.brand::before {
-  content: '';
-  position: absolute;
-  inset: -72% -78%;
-  z-index: -1;
-  pointer-events: none;
-  background: radial-gradient(
-    ellipse closest-side,
-    #f5fcff 0%,
-    #ecf9fff5 44%,
-    #bceaff59 74%,
-    transparent
-  );
 }
 .deai-logo {
   display: block;
