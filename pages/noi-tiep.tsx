@@ -1,7 +1,9 @@
 import Head from 'next/head';
 import Image from 'next/image';
 import Link from 'next/link';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useEffectEvent, useRef, useState, type ReactNode } from 'react';
+import { TimedAudio } from '../components/GameAudio';
+import useCountdown from '../components/useCountdown';
 import Icon from '../components/Icon';
 import Logo from '../components/Logo';
 import {
@@ -10,52 +12,7 @@ import {
 } from '../src/noi-tiep';
 import s from '../styles/NoiTiep.module.css';
 
-function Countdown() {
-  const [seconds, setSeconds] = useState(15);
-  const [running, setRunning] = useState(false);
-  useEffect(() => {
-    if (!running) return;
-    const end = Date.now() + seconds * 1000;
-    const id = window.setTimeout(() => {
-      const remaining = Math.max(0, Math.ceil((end - Date.now()) / 1000));
-      setSeconds(remaining);
-      if (!remaining) setRunning(false);
-    }, 1000);
-    return () => clearTimeout(id);
-  }, [running, seconds]);
-
-  return (
-    <button
-      className={seconds <= 5 ? s.urgent : undefined}
-      onClick={() => {
-        if (!seconds) setSeconds(15);
-        setRunning(!running);
-      }}
-    >
-      <Icon name="time" />
-      {seconds ? (running ? 'Tạm dừng' : seconds === 15 ? 'Đếm giờ' : 'Tiếp tục') + ' · ' + seconds + 's' : 'Hết giờ · Chạy lại'}
-    </button>
-  );
-}
-
-function Music() {
-  const audio = useRef<HTMLAudioElement>(null);
-  const [playing, setPlaying] = useState(false);
-  const [error, setError] = useState(false);
-  return (
-    <>
-      <audio ref={audio} src="/sounds/gaming.mp3" preload="none" loop
-        onPlaying={() => setPlaying(true)} onPause={() => setPlaying(false)} />
-      <button aria-pressed={playing} onClick={() => {
-        const player = audio.current!;
-        if (!player.paused) return player.pause();
-        player.volume = 0.25;
-        setError(false);
-        player.play().catch(() => setError(true));
-      }}>{error ? 'Thử lại nhạc' : playing ? 'Ⅱ Dừng nhạc' : '♫ Nhạc nền'}</button>
-    </>
-  );
-}
+const questionTime = 15_000;
 
 function SpeechBubbles() {
   return (
@@ -109,7 +66,7 @@ function Picture({ question, revealed }: { question: Question; revealed: boolean
   );
 }
 
-function Prompt({ question, revealed }: { question: Question; revealed: boolean }) {
+function Prompt({ question, revealed, children }: { question: Question; revealed: boolean; children: ReactNode }) {
   const [hint, setHint] = useState(false);
   const { image, line } = question;
   const [before, answer, after] = image ? ['', line, ''] : line.split(/\[([^\]]+)\]/);
@@ -126,7 +83,7 @@ function Prompt({ question, revealed }: { question: Question; revealed: boolean 
       </h1>
       <div className={s.options}>
         {revealed ? <span>MC chấm câu trả lời</span> : <>
-          <Countdown />
+          {children}
           <button aria-pressed={hint} onClick={() => setHint(!hint)}>{hint ? 'Ẩn gợi ý' : 'Gợi ý chữ đầu'}</button>
         </>}
       </div>
@@ -138,6 +95,10 @@ export default function NoiTiep() {
   const [names, setNames] = useState<string[]>(Array(players).fill(''));
   const [match, setMatch] = useState<Match | null>(null);
   const [full, setFull] = useState(false);
+  const [deadline, setDeadline] = useState<number | null>(null);
+  const [remaining, setRemaining] = useState(questionTime);
+  const seconds = Math.ceil(remaining / 1000);
+  const running = deadline !== null;
   const previous = useRef<Match['questions']>([]);
   const marks = match?.marks ?? [];
   const phase = match?.phase;
@@ -147,27 +108,51 @@ export default function NoiTiep() {
   const question = match?.questions[marks.length];
   const winners = scores.filter(player => player.rank === 1);
 
+  useCountdown(deadline, left => {
+    setRemaining(left);
+    if (!left) setDeadline(null);
+  });
+
+  function startClock(time = questionTime) {
+    setRemaining(time);
+    setDeadline(Date.now() + time);
+  }
+
+  function toggleClock() {
+    if (deadline === null) return startClock(remaining || questionTime);
+    setRemaining(Math.max(0, deadline - Date.now()));
+    setDeadline(null);
+  }
+
   function act(action: Action) {
-    setMatch(current => current && advance(current, action));
+    if (!match) return;
+    const next = advance(match, action);
+    if (next === match) return;
+    setMatch(next);
+    if (next.phase === 'question') startClock();
+    else setDeadline(null);
   }
 
   function reset() {
     if (match && phase !== 'result' && !window.confirm('Kết thúc ván này và xóa điểm của cả 3 người?')) return;
     previous.current = match?.questions ?? [];
+    setDeadline(null);
     setMatch(null);
   }
 
+  const onKeyDown = useEffectEvent((event: KeyboardEvent) => {
+    if (event.repeat || event.ctrlKey || event.metaKey || event.altKey || !phase) return;
+    if (event.key === 'ArrowLeft') act('undo');
+    else if (event.key === ' ' && phase === 'question') act('reveal');
+    else if (event.key === ' ' && phase === 'handoff') act('nextPlayer');
+    else if (event.key.toLowerCase() === 'd') act('correct');
+    else if (event.key.toLowerCase() === 's') act('wrong');
+    else return;
+    event.preventDefault();
+  });
+
   useEffect(() => {
-    function keydown(event: KeyboardEvent) {
-      if (event.repeat || event.ctrlKey || event.metaKey || event.altKey || !phase) return;
-      if (event.key === 'ArrowLeft') act('undo');
-      else if (event.key === ' ' && phase === 'question') act('reveal');
-      else if (event.key === ' ' && phase === 'handoff') act('nextPlayer');
-      else if (event.key.toLowerCase() === 'd') act('correct');
-      else if (event.key.toLowerCase() === 's') act('wrong');
-      else return;
-      event.preventDefault();
-    }
+    function keydown(event: KeyboardEvent) { onKeyDown(event); }
     function changed() { setFull(Boolean(document.fullscreenElement)); }
     window.addEventListener('keydown', keydown);
     document.addEventListener('fullscreenchange', changed);
@@ -175,7 +160,7 @@ export default function NoiTiep() {
       window.removeEventListener('keydown', keydown);
       document.removeEventListener('fullscreenchange', changed);
     };
-  }, [phase]);
+  }, []);
 
   return (
     <>
@@ -184,7 +169,7 @@ export default function NoiTiep() {
         <header className={s.header}>
           <Link href="/" className="brand" aria-label="Về màn chào mừng"><Logo /></Link>
           <div className={s.tools}>
-            <Music />
+            <TimedAudio ticking={running} music={running || (phase === 'answer' && seconds > 0)} />
             {match && phase !== 'result' && <button onClick={reset}>Ván mới</button>}
             <button
               className="fullscreen"
@@ -199,6 +184,7 @@ export default function NoiTiep() {
           <form className={s.intro} onSubmit={e => {
             e.preventDefault();
             setMatch(startMatch(previous.current));
+            startClock();
           }}>
             <SpeechBubbles />
             <div className={s.label}>Ca dao · Tục ngữ · Đuổi hình bắt chữ</div>
@@ -257,7 +243,12 @@ export default function NoiTiep() {
                       <i key={i} data-state={i === offset ? 'current' : marks[active * perPlayer + i]} />
                     ))}
                   </div>
-                  <Prompt key={marks.length} question={question} revealed={phase === 'answer'} />
+                  <Prompt key={marks.length} question={question} revealed={phase === 'answer'}>
+                    <button className={seconds <= 5 ? s.urgent : undefined} onClick={toggleClock} aria-live="off">
+                      <Icon name="time" />
+                      {seconds ? `${running ? 'Tạm dừng' : 'Tiếp tục'} · ${seconds}s` : 'Hết giờ · Chạy lại'}
+                    </button>
+                  </Prompt>
                   <div className={s.buttons}>
                     {phase === 'question' ?
                       <button className={`primary ${s.cta}`} onClick={() => act('reveal')}>Hiện đáp án <kbd>Space</kbd></button> :

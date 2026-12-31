@@ -44,7 +44,6 @@
   justify-content: space-between;
 }
 .tools { gap: 1.8em; font-size: clamp(15px, 1.2vw, 26px); }
-.tools button[aria-pressed="true"] { color: var(--gold); }
 .intro, .round {
   display: flex;
   width: 94%;

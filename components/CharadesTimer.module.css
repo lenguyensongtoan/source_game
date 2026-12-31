@@ -50,7 +50,8 @@
 .controls { gap: .8em; }
 .controls button { padding: .65em 1.1em; }
 .controls svg { width: 1.15em; height: 1.15em; }
-.reset {
+.controls button[aria-label] { padding: .65em; }
+.reset, .controls button[aria-label] {
   border: 1px solid #bedaff66;
   border-radius: 3em;
   background: #041329cc;
@@ -58,7 +59,8 @@
 @media (max-width: 850px) {
   .dial { width: min(78vw, 355px); font-size: min(4.85vw, 22px); }
   .teams button { padding-inline: .8em; }
-  .controls button { padding-inline: .85em; }
+  .controls { gap: .5em; }
+  .controls button { padding-inline: .62em; gap: .35em; }
 }
 .board {
   min-width: 0;

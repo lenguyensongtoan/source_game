@@ -7,5 +7,7 @@ node_modules/
 public/assets/
 public/sounds/*
 !public/sounds/gaming.mp3
+!public/sounds/dong-ho-tich-tac.mp3
+!public/sounds/loto.mp3
 public/bg_welcome.png
 public/videos/DeAI_2026_Mot-nam-co-nhau_V4.mp4

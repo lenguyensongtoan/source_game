@@ -1,7 +1,9 @@
-import { useEffect, useState, type ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import {
   drawCards, duration, finished, mark, perTeam, readyTeams, score, winners, type Turn,
 } from '../src/doan-chu';
+import { TimedAudio } from './GameAudio';
+import useCountdown from './useCountdown';
 import Icon from './Icon';
 import s from './CharadesTimer.module.css';
 
@@ -20,19 +22,10 @@ export default function CharadesTimer({ visible, children }: { visible: boolean;
   const leaders = winners(teams);
   const card = cards[marks.length];
 
-  // Use the deadline, so delayed callbacks in a background tab don't extend a turn.
-  useEffect(() => {
-    if (deadline === null) return;
-    let timer: number;
-    const tick = () => {
-      const left = Math.max(0, deadline - Date.now());
-      setTeams(current => current.map((t, i) => i === team ? { ...t, remaining: left } : t));
-      if (left === 0) setDeadline(null);
-      else timer = window.setTimeout(tick, left % 1000 || 1000);
-    };
-    timer = window.setTimeout(tick, 0);
-    return () => window.clearTimeout(timer);
-  }, [deadline, team]);
+  useCountdown(deadline, left => {
+    setTeams(current => current.map((t, i) => i === team ? { ...t, remaining: left } : t));
+    if (left === 0) setDeadline(null);
+  });
 
   if (!visible) return children;
 
@@ -163,6 +156,7 @@ export default function CharadesTimer({ visible, children }: { visible: boolean;
           <button className={s.reset} disabled={running || !cards.length} onClick={() => reset(false)}>
             <Icon name="reset" /> Đặt lại
           </button>
+          <TimedAudio ticking={running} compact />
         </div>
       </div>
     </>

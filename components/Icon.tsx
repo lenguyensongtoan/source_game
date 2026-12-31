@@ -7,6 +7,8 @@ const paths = {
   external: 'M6 18 18 6M7 6h11v11',
   time: 'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0 M12 7v5l3 2',
   podium: 'M3 20V10h6v10H3Zm6 0V4h6v16H9Zm6 0v-7h6v7h-6Z',
+  sound: 'M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14',
+  muted: 'M3 9h4l5-4v14l-5-4H3zM16 9l6 6m0-6-6 6',
   pause: 'M8 5v14M16 5v14',
   reset: 'M3 4v6h6M3 10a9 9 0 1 1 1.3 7',
   play: 'M6 4l13 8-13 8z',

@@ -20,9 +20,13 @@ Nhấn nút toàn màn hình để ẩn thanh điều hướng. Di chuột lên 
 
 Bấm **Luật chơi** trên thanh điều hướng, nhập mật khẩu 4 số rồi nhấn **Enter** để mở trang trong tab mới. Mã chỉ được kiểm tra ở menu trên trình duyệt. Các đường dẫn trực tiếp vẫn mở được. Chọn tên trò hoặc dùng phím **←** và **→** để chuyển giữa Bingo, Quiz tại bàn, Nói tiếp nào!, Đoán chữ và Đua vịt.
 
-- **Bingo** dùng thẻ mẫu số 01. Chọn **Hàng ngang**, **Hàng dọc** hoặc **Đường chéo** để minh họa 5 ô thắng. Nếu nhiều người cùng thắng một lượt và chỉ có một phần quà, MC bốc thăm giữa những người có đường thắng hợp lệ.
+- **Bingo** dùng thẻ mẫu số 01. Bấm **Bắt đầu Bingo** để phát lặp nhạc lô tô. MC có thể tạm dừng và tiếp tục nhạc. Chuyển sang trò khác sẽ dừng nhạc lô tô. Chọn **Hàng ngang**, **Hàng dọc** hoặc **Đường chéo** để minh họa 5 ô thắng. Nếu nhiều người cùng thắng một lượt và chỉ có một phần quà, MC bốc thăm giữa những người có đường thắng hợp lệ.
 - **Quiz tại bàn** mở Quiz.com để MC tạo phòng và chiếu mã QR của phiên chơi. Mỗi người tham gia bằng điện thoại riêng. Ba người cao điểm nhất nhận quà.
 - [**Đoán chữ**](http://localhost:3000/game#doan-chu) có 3 đội, mỗi đội 2 người và 3 phút cho 10 từ khóa. Người đoán quay lưng với màn hình. Người diễn nhìn từ khóa và chỉ dùng cử chỉ, nét mặt.
+
+## Âm thanh khi chơi
+
+**Nói tiếp nào!** và **Đoán chữ** tự phát lặp nhạc nền và tiếng tích tắc khi bắt đầu tính giờ. Dùng nút loa để tắt hoặc bật cả hai mà không làm gián đoạn đồng hồ. Tạm dừng hoặc hết giờ sẽ dừng âm thanh. Nếu trình duyệt chặn phát âm thanh, bấm nút thử lại.
 
 ## Điều khiển Đoán chữ
 
@@ -31,7 +35,7 @@ Chọn đội rồi bấm **Bắt đầu**. Mỗi đội nhận 4 câu dễ, 4 c
 - **Đúng +1** cộng 1 điểm, **Bỏ qua** không cộng điểm. Cả hai nút đều chuyển câu. **Hoàn tác** cho phép chấm lại câu gần nhất khi vẫn còn thời gian.
 - **Tạm dừng** ẩn từ khóa và cho phép đổi đội. **Tiếp tục** hiện lại đúng từ đang chơi. Đồng hồ chuyển đỏ trong 10 giây cuối. Khi hết giờ hoặc hết 10 câu, chọn đội tiếp theo.
 - Khi cả ba đội chơi xong, màn hình hiện điểm từng đội và đội thắng. Nếu bằng điểm cao nhất, các đội đồng hạng nhất. **Chơi ván mới** trộn lại đề và tránh 30 từ của ván vừa xong.
-- **Đặt lại** xóa điểm, thời gian và bộ từ của riêng đội đang chọn. Chuyển mục luật chơi vẫn giữ đồng hồ chạy. Tải lại trang sẽ xóa tiến độ cả ba đội.
+- **Đặt lại** xóa điểm, thời gian và bộ từ của riêng đội đang chọn. Chuyển mục luật chơi vẫn giữ đồng hồ chạy và tạm ngắt âm thanh của Đoán chữ cho đến khi quay lại. Tải lại trang sẽ xóa tiến độ cả ba đội.
 
 ## Nói tiếp nào!
 
@@ -41,7 +45,7 @@ Mỗi người chơi riêng một lượt 15 câu liên tiếp, gồm 5 câu ca 
 
 - **Space** mở đáp án. MC nghe câu trả lời, nhấn **D** nếu đúng hoặc **S** nếu sai để chấm và chuyển câu. Với ca dao và tục ngữ có nhiều dị bản, MC quyết định chấp nhận cách nói tương đương.
 - **←** quay lại chấm câu trước, kể cả ở màn chuyển lượt hoặc màn kết quả.
-- **Đếm giờ** chạy 15 giây khi MC bấm. Có thể tạm dừng, bật gợi ý chữ đầu hoặc bật nhạc nền. Hết giờ MC vẫn chủ động mở đáp án.
+- Đồng hồ tự đếm 15 giây ngay khi bắt đầu lượt và mỗi khi sang câu mới. Bấm **Tạm dừng** hoặc **Tiếp tục** để điều khiển đồng hồ. Hết giờ, MC có thể bấm **Chạy lại** hoặc mở đáp án. Khi hiện đáp án trước khi hết giờ, tiếng tích tắc dừng và nhạc nền tiếp tục trong lúc chấm điểm.
 - Sau mỗi lượt, nhấn **Bắt đầu lượt** hoặc **Space** khi người tiếp theo đã sẵn sàng. Chọn **Chơi ván mới** để giữ tên và trộn bộ câu khác.
 - **Đuổi hình bắt chữ** có 2 tranh gợi ý gián tiếp và 1 tranh che ô trong mỗi lượt. Đoán trọn câu theo tranh. MC có thể mở tranh minh họa rõ hơn hoặc bỏ các ô che.
 - **Nhìn hình đoán ý** có câu hỏi riêng cho từng ảnh cũ. Các bản sao của cùng một ảnh không xuất hiện chung trong một ván.

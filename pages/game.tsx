@@ -1,6 +1,7 @@
 import Head from 'next/head';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
+import { BingoAudio } from '../components/GameAudio';
 import BingoExample from '../components/BingoExample';
 import CharadesTimer from '../components/CharadesTimer';
 import { minutesPerTeam, perTeam } from '../src/doan-chu';
@@ -127,6 +128,7 @@ export default function Game() {
               <ol>
                 {game.steps.map((step, i) => <li key={i}><span>{step}</span></li>)}
               </ol>
+              {game.id === 'bingo' && <BingoAudio className={`primary ${s.launch}`} />}
               {game.id === 'doan-chu' && (
                 <p className={s.exampleNote}>Mỗi lượt có 4 câu dễ, 4 câu vừa và 2 câu khó. Mỗi từ đoán đúng được 1 điểm.</p>
               )}
